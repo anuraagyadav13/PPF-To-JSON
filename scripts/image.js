@@ -61,8 +61,7 @@ function cleanJsonResponse(text) {
 //formatter/summarizer - utility 
 async function formatText(rawText, userPrompt, startNumber = 1) {
     try {
-        const prompt = `Extract questions and answers from the following text in the format specified below. 
-        If the text is in Hindi, translate it to English before processing.
+        const prompt = `Extract questions and answers from the following text in the format specified below.
         
         Text: """${rawText}"""
         
@@ -203,5 +202,3 @@ module.exports={
 if(require.main===module){
     main();
 }
-
-

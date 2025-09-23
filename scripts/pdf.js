@@ -7,7 +7,9 @@ const sharp = require("sharp");
 //spawn to use child process to run pdfpoppler 
 const { spawn } = require('child_process');
 //path of binaries of pdfpoppler in your operating system
-const PDFTOPPM = process.env.PDFTOPPM_PATH || '/opt/homebrew/bin/pdftoppm';
+// For Windows, update this path to where pdftoppm.exe is located
+// Example: 'C:\\path\\to\\poppler\\bin\\pdftoppm.exe'
+const PDFTOPPM = process.env.PDFTOPPM_PATH || 'pdftoppm';
 //Importing pdf.js library for parsing our pdf and get its text 
 const pdfJs = require("pdfjs-dist/legacy/build/pdf.js");
 // Importing Google Generative AI
@@ -113,25 +115,72 @@ async function extractTextFromPDF(pdfPath) {
     ]);
   };
 
-  //to combat diff patterns pdfpoppler might give while generating images
-  //for eg -> page-1.png , page-01.png ,page-001.png ... and so on
-  //having a  fallback to handle incase nothing works  
+  // Improved file finding with better error handling and logging
   function findOutputFile(prefix, pageNum, format, dir) {
-    const files = fs.readdirSync(dir);
-    const candidates = [
-      `${prefix}-${pageNum}.${format}`,
-      `${prefix}-${String(pageNum).padStart(2, '0')}.${format}`,
-      `${prefix}-${String(pageNum).padStart(3, '0')}.${format}`,
-      `${prefix}${pageNum}.${format}`,
-      `${prefix}${String(pageNum).padStart(2,'0')}.${format}`
-    ];
-    for (const c of candidates) {
-      if (files.includes(c)) return path.join(dir, c);
+    try {
+      if (!fs.existsSync(dir)) {
+        console.error(`Directory does not exist: ${dir}`);
+        return null;
+      }
+      
+      const files = fs.readdirSync(dir);
+      if (files.length === 0) {
+        console.error(`No files found in directory: ${dir}`);
+        return null;
+      }
+      
+      // Try different filename patterns
+      const patterns = [
+        `${prefix}-${pageNum}.${format}`,
+        `${prefix}-${String(pageNum).padStart(2, '0')}.${format}`,
+        `${prefix}-${String(pageNum).padStart(3, '0')}.${format}`,
+        `${prefix}${pageNum}.${format}`,
+        `${prefix}${String(pageNum).padStart(2,'0')}.${format}`,
+        // More patterns for different PDF tools
+        `page_${pageNum}.${format}`,
+        `page-${pageNum}.${format}`,
+        `page_${String(pageNum).padStart(3, '0')}.${format}`
+      ];
+
+      // Try exact matches first
+      for (const pattern of patterns) {
+        if (files.includes(pattern)) {
+          return path.join(dir, pattern);
+        }
+      }
+
+      // Try case-insensitive match
+      for (const file of files) {
+        if (file.toLowerCase() === `${prefix}-${pageNum}.${format}`.toLowerCase()) {
+          return path.join(dir, file);
+        }
+      }
+
+      // Try partial matches
+      const partialMatch = files.find(f => 
+        f.startsWith(prefix) && 
+        f.endsWith(`.${format}`) && 
+        (f.includes(String(pageNum)) || f.includes(String(pageNum).padStart(2, '0')))
+      );
+      
+      if (partialMatch) {
+        return path.join(dir, partialMatch);
+      }
+
+      // As a last resort, return any file with the right extension
+      const anyMatch = files.find(f => f.endsWith(`.${format}`));
+      if (anyMatch) {
+        console.warn(`Could not find exact match, using ${anyMatch}`);
+        return path.join(dir, anyMatch);
+      }
+
+      console.error(`No ${format} files found in ${dir}`);
+      return null;
+      
+    } catch (error) {
+      console.error(`Error finding output file: ${error.message}`);
+      return null;
     }
-    const fallback = files.find(f => f.startsWith(prefix + "-") && f.endsWith("." + format) && f.includes(String(pageNum)));
-    if (fallback) return path.join(dir, fallback);
-    const any = files.find(f => f.startsWith(prefix + "-") && f.endsWith("." + format));
-    return any ? path.join(dir, any) : null;
   }
 
   //iterating for each page
@@ -141,49 +190,109 @@ async function extractTextFromPDF(pdfPath) {
     const pageText = textContent.items.map(item => item.str);
     const joinedLen = pageText.join("").length;
 
-    //if length of parsed content less than threshold(it is an image)
-    if (joinedLen < TEXT_THRESHOLD) {
-      console.log(`Page ${pageNum} appears to be an image.. using OCR`);
+      // Check if page is an image or has insufficient text
+      if (joinedLen < TEXT_THRESHOLD) {
+        console.log(`\n📄 Page ${pageNum} appears to be an image or has insufficient text (${joinedLen} chars < ${TEXT_THRESHOLD} threshold).. using OCR`);
+        
+        let outputPath = null;
+        let grayPath = null;
+        let ocrText = '';
+        
+        try {
+          // Step 1: Convert PDF page to image with higher DPI for better OCR
+          const useDpi = 400; // Increased DPI for better Hindi character recognition
+          console.log(`🔄 Converting page ${pageNum} to image (${useDpi} DPI)...`);
+          
+          // Run pdftoppm with increased timeout and error handling
+          const { stderr } = await runPdftoppmOnePage(
+            pdfPath, 
+            pageNum, 
+            pagePrefix, 
+            tempDir, 
+            useDpi, 
+            180000 // 3 minute timeout
+          );
+          
+          if (stderr && stderr.trim()) {
+            console.warn(`⚠️ pdftoppm stderr: ${stderr}`);
+          }
 
-      let outputPath = null;
-      let grayPath = null;
+          // Find the produced image file
+          outputPath = findOutputFile(pagePrefix, pageNum, format, tempDir);
+          if (!outputPath) {
+            throw new Error(`❌ Converted image not found in ${tempDir}`);
+          }
+          console.log(`✅ Image generated: ${outputPath}`);
 
-      try {
-        console.log(`> starting pdftoppm convert for page ${pageNum} (dpi ${dpi})`);
-        // run pdftoppm for this page (120s timeout).
-        const { stderr } = await runPdftoppmOnePage(pdfPath, pageNum, pagePrefix, tempDir, dpi, 120000);
-        if (stderr && stderr.trim()) console.log(`pdftoppm stderr: ${stderr}`);
+          // Create grayscale version for better OCR
+          grayPath = outputPath.replace(/\.(png|jpe?g)$/i, "_gray.$1");
+          console.log(`🖼️  Converting to grayscale for better OCR...`);
+          
+          // Use sharp to enhance the image before OCR
+          try {
+            await runWithTimeout(
+              sharp(outputPath)
+                .grayscale()
+                .normalize()
+                .modulate({ brightness: 1.1, contrast: 1.1 })
+                .sharpen()
+                .toFile(grayPath),
+              30000, // 30s timeout
+              `sharp grayscale page ${pageNum}`
+            );
+            console.log(`✅ Grayscale image saved: ${grayPath}`);
+          } catch (sharpError) {
+            console.warn(`⚠️ Image processing warning: ${sharpError.message}. Continuing with original image.`);
+            grayPath = outputPath; // Fallback to original image
+          }
 
-        // find the produced PNG
-        outputPath = findOutputFile(pagePrefix, pageNum, format, tempDir);
-        if (!outputPath) throw new Error("Converted image not found in temp dir");
-
-        console.log(`> found output at ${outputPath} — converting to grayscale (sharp)`);
-        grayPath = outputPath.replace(/\.png$/i, "_gray.png");
-
-        // run sharp with timeout to convert to grayscale for better ocr 
-        await runWithTimeout(
-          sharp(outputPath).grayscale().toFile(grayPath),
-          20000,
-          `sharp grayscale page ${pageNum}`
-        );
-        console.log(`> grayscale saved to ${grayPath}`);
-
-        // OCR with timeout 
-        console.log(`> starting OCR on ${grayPath}`);
-        const ocrText = await runWithTimeout(
-          extractTextFromImage(grayPath),
-          60000,
-          `OCR page ${pageNum}`
-        );
-        console.log(`> OCR finished for page ${pageNum} (length ${String(ocrText || "").length})`);
-
-        // append OCR result
-        extractedText += `--- Page ${pageNum} (OCR) ---\n${ocrText}\n\n`;
+          // Perform OCR with timeout and retry logic
+          const maxRetries = 2;
+          let retryCount = 0;
+          let lastError = null;
+          
+          while (retryCount <= maxRetries) {
+            try {
+              console.log(`🔍 Running OCR (attempt ${retryCount + 1}/${maxRetries + 1})...`);
+              ocrText = await runWithTimeout(
+                extractTextFromImage(grayPath),
+                120000, // 2 minute timeout per attempt
+                `OCR page ${pageNum}`
+              );
+              
+              if (ocrText && ocrText.trim().length > 10) { // Ensure we got meaningful text
+                console.log(`✅ OCR successful! Extracted ${ocrText.length} characters`);
+                break;
+              } else {
+                throw new Error('OCR returned empty or insufficient text');
+              }
+              
+            } catch (ocrError) {
+              lastError = ocrError;
+              retryCount++;
+              if (retryCount <= maxRetries) {
+                console.warn(`⚠️ OCR attempt ${retryCount} failed: ${ocrError.message}. Retrying...`);
+                await new Promise(resolve => setTimeout(resolve, 2000)); // Wait 2s before retry
+              }
+            }
+          }
+          
+          if (!ocrText || ocrText.trim().length <= 10) {
+            throw lastError || new Error('OCR failed after all retries');
+          }
+          
+          // Append OCR result with page marker
+          extractedText += `--- Page ${pageNum} (OCR) ---\n${ocrText}\n\n`;
 
       } catch (err) {
-        console.error(`OCR failed for page ${pageNum}:`, err && err.message ? err.message : err);
-        extractedText += `--- Page ${pageNum} ---\n${pageText.join(" ")}\n\n`;
+        const errorMsg = `OCR failed for page ${pageNum}: ${err && err.message ? err.message : err}`;
+        console.error('\x1b[31m%s\x1b[0m', errorMsg); // Red color for error
+        if (err.message && err.message.includes('pdftoppm')) {
+          console.error('\x1b[33m%s\x1b[0m', 'Please make sure Poppler is installed and added to your system PATH.');
+          console.error('\x1b[33m%s\x1b[0m', 'Download Poppler for Windows: https://github.com/oschwartz10612/poppler-windows/releases/');
+          console.error('\x1b[33m%s\x1b[0m', 'After installation, add the bin folder to your system PATH or set the PDFTOPPM_PATH environment variable.');
+        }
+        extractedText += `--- Page ${pageNum} (OCR Failed) ---\n${pageText.join(" ")}\n\n`;
       } finally {
         try { if (outputPath && fs.existsSync(outputPath)) fs.unlinkSync(outputPath); } catch (e) {}
         try { if (grayPath && fs.existsSync(grayPath)) fs.unlinkSync(grayPath); } catch (e) {}
@@ -208,21 +317,28 @@ function cleanJsonResponse(text) {
 //formatter/summarizer - utility 
 async function formatText(rawText, userPrompt, startNumber = 1) {
     try {
-        const prompt = `Extract questions and answers from the following text in the format specified below. 
-        If the text is in Hindi, translate it to English before processing.
+        const prompt = `Please carefully analyze the following text and extract all educational content, questions, and answers. 
+        If the text appears to be just page numbers or navigation, look deeper for actual content.
         
         Text: """${rawText}"""
         
         Format the output as a JSON array of objects with the following structure:
         [
             {
-                "question": "The question text",
-                "options": ["Option 1", "Option 2", ...],
-                "answer": "The correct answer",
-                "explanation": "Explanation for the answer"
+                "\u092A\u094D\u0930\u0936\u094D\u0928": "The question text in Hindi",
+                "\u0935\u093F\u0915\u0932\u094D‍प": ["Option 1 in Hindi", "Option 2 in Hindi", ...],
+                "\u0909\u0924\u094D\u0924\u0930": "The correct answer in Hindi",
+                "\u0935\u094D‍य\u093E\u0916\u094D‍य\u093E": "Explanation in Hindi"
             },
             ...
         ]
+        
+        Important notes:
+        1. If the text seems to be just page numbers, look for actual content in the text
+        2. If you find any educational content, questions, or answers, include them
+        3. If the text is in English, translate it to Hindi
+        4. If no questions are found, try to extract key concepts or important points
+        5. If the text is from an educational book, focus on extracting learning content
         
         ${userPrompt ? `Additional instructions: ${userPrompt}` : ''}
         `;
