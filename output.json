@@ -1,72 +1,1797 @@
 {
-  "success": true,
   "results": [
     {
-      "question": "विधवा और एक ...................... की पुन: शादी हो गई। रेखांकित शब्द का लिंग बदलें।",
+      "question": "किसे किशोर मनोविज्ञान के पिता से जाना जाता है?",
       "options": [
-        "सधवा",
-        "मधुआ",
-        "विदुर",
-        "बंधुआ"
+        "A) स्टेनले हॉल",
+        "B) गेरिसन",
+        "C) गैसेल",
+        "D) थार्नडाइक"
       ],
-      "answer": "विदुर",
-      "explanation": "विधवा का लिंग बदलने पर विदुर होता है।"
+      "answer": "A) स्टेनले हॉल",
+      "explanation": "स्टेनले हॉल को किशोर मनोविज्ञान के पिता के रूप में जाना जाता है।"
     },
     {
-      "question": "हमने पुस्तक मेले से ............................... खरीदी। (पुस्तक)",
+      "question": "19वीं शताब्दी में अमेरिका में बाल अध्ययन आंदोलन के जनक माने जाते हैं?",
       "options": [
-        "पुस्तक",
-        "पुस्तकें",
-        "पुस्तकों",
-        "पुस्तिका"
+        "A) वुडवर्थ",
+        "B) स्टेनले हॉल",
+        "C) पॉवलाव",
+        "D) क्रो एवं क्रो"
       ],
-      "answer": "पुस्तकें",
-      "explanation": "पुस्तक का सही बहुवचन पुस्तकें है।"
+      "answer": "B) स्टेनले हॉल",
+      "explanation": "स्टेनले हॉल को 19वीं शताब्दी में अमेरिका में बाल अध्ययन आंदोलन के जनक माना जाता है।"
     },
     {
-      "question": "मैंने कभी चार ........................... वाली बग्घी नहीं देखी। (घोड़ा )",
+      "question": "बाल विकास का अध्ययन क्षेत्र है?",
       "options": [
-        "घोड़ा",
-        "घोड़ों",
-        "घोड़े",
-        "घोड़ी"
+        "A) बाल विकास की विभिन्न अवस्थाओं का अध्ययन।",
+        "B) वातावरण का बाल विकास पर पड़ने वाले प्रभावों का अध्ययन।",
+        "C) वैयक्तिक विभिन्नताओं का अध्ययन।",
+        "D) उपर्युक्त सभी"
       ],
-      "answer": "घोड़े",
-      "explanation": "घोड़ा का सही बहुवचन घोड़े है।"
+      "answer": "D) उपर्युक्त सभी",
+      "explanation": "बाल विकास के अध्ययन क्षेत्र में बाल विकास की विभिन्न अवस्थाओं का अध्ययन, वातावरण का बाल विकास पर पड़ने वाले प्रभावों का अध्ययन और वैयक्तिक विभिन्नताओं का अध्ययन शामिल है।"
     },
     {
-      "question": "वीरांगना शब्द का बहुवचन है -",
+      "question": "4Q. ....... पूर्व प्रसतिकाल के प्रारम्भ से किशोरावस्था के\nअंत तक अध्ययन करता है?\n....... studies from the beginning of prenatal\nperiod to the end of adolescence?",
       "options": [
-        "वीरांगनें",
-        "वीरांगनाएँ",
-        "वीरांगन",
-        "बीरप्रसू"
+        "A) विकासात्मक मनोविज्ञान (Developmental\npsychology)",
+        "B) बाल मनोविज्ञान (Child psychology)",
+        "C) मानव मनोविज्ञान (Human psychology)",
+        "D) दैहिक मनोविज्ञान (Physiological psychology)"
       ],
-      "answer": "वीरांगनाएँ",
-      "explanation": "वीरांगना शब्द का बहुवचन वीरांगनाएँ है।"
+      "answer": "A) विकासात्मक मनोविज्ञान (Developmental\npsychology)",
+      "explanation": "विकासात्मक मनोविज्ञान पूर्व प्रसतिकाल के प्रारम्भ से किशोरावस्था के अंत तक अध्ययन करता है।"
     },
     {
-      "question": "'बंदर' शब्द का बहुवचन है -",
+      "question": "\"विकास कभी न समाप्त होने वाली प्रक्रिया 81\" यह कथन विकास के किस सिद्धांत से सम्बन्धित है?\n\"Development is a never-ending process.\" This statement is related to which principle of development?",
       "options": [
-        "वानरों",
-        "कपियों",
-        "बंदरों",
-        "कीशों"
+        "A) एकीकरण का सिद्धांत (Principle of Integration)",
+        "B) अन्त:क्रिया का सिद्धांत (Principle of Interaction)",
+        "C) निरन्तरता का सिद्धांत (Principle of Continuity)",
+        "D) अन्त: सम्बन्ध का सिद्धांत (Principle of Interrelation)"
       ],
-      "answer": "बंदरों",
-      "explanation": "बंदर शब्द का बहुवचन बंदरों है।"
+      "answer": "C) निरन्तरता का सिद्धांत (Principle of Continuity)",
+      "explanation": null
     },
     {
-      "question": "‘@Y शब्द का बहुवचन हैं -",
+      "question": "विकास के किस सिद्धांत के अनुसार विकास गर्भधारण से मृत्यु तक निरंतर प्रक्रिया है?\nAccording to which principle of development, development is a continuous process from conception to death?",
       "options": [
-        "बालाओं",
-        "नारियाँ",
-        "महिलायें",
-        "वधुओं"
+        "A) एकीकरण का सिद्धांत (Principle of Integration)",
+        "B) एकरुपता का सिद्धांत (Principle of Uniformity)",
+        "C) निरंतरता का सिद्धांत (Principle of Continuity)",
+        "D) भविष्यवाणी का सिद्धांत (Principle of Predictability)"
       ],
-      "answer": "नारियाँ",
-      "explanation": "नारियाँ सही बहुवचन है।"
+      "answer": "C) निरंतरता का सिद्धांत (Principle of Continuity)",
+      "explanation": null
+    },
+    {
+      "question": "कौनसा कथन सही नहीं है?\nWhich statement is not correct?",
+      "options": [
+        "A) विकास लम्बवत्‌ (linear) सीधा न होकर वर्तलाकार (spiral) होता है।",
+        "B) विकास की गति की दर एक सी रहती है",
+        "C) विकास मस्तिष्का धोमुखी (cephalocaudal) क्रम में होता है।",
+        "D) विकास केन्द्र से बाहर (proximo-distal) की ओर होता है।"
+      ],
+      "answer": "B) विकास की गति की दर एक सी रहती है",
+      "explanation": null
+    },
+    {
+      "question": "निम्नलिखित में से कौनसा विकास का सत्य सिद्धांत नहीं है?\nWhich of the following is NOT a true principle of development?",
+      "options": [
+        "A) विकास परिपक्वता तथा सीखने की उपज है",
+        "B) विकासात्मक पैटर्न अपूर्वानुमेय होते है",
+        "C) विकास में परिवर्तन होता है",
+        "D) प्रारम्भिक विकास पश्चवर्ती विकास से अधिक महत्वपूर्ण होता है।"
+      ],
+      "answer": "B) विकासात्मक पैटर्न अपूर्वानुमेय होते है",
+      "explanation": null
+    },
+    {
+      "question": "-   \"मानव विकास आजीवन चलता रहता है, यद्यपि दो व्यक्ति बराबर नहीं होते है, किन्तु सभी सामान्य बालकों में विकास का क्रम एक सा रहता 21\" यह कथन विकास के किस सिद्धांत की ओर संकेत करता है?",
+      "options": [
+        "A) सतत विकास का सिद्धांत (Principle of Continuity)",
+        "B) परस्पर संबंध का सिद्धांत (Principle of Interrelation)",
+        "C) समान प्रतिरूप का सिद्धांत (Principle of Uniform Pattern)",
+        "D) सामान्य से विशिष्ट अनुक्रियाओं का सिद्धांत (Principle of General to Specific Response)"
+      ],
+      "answer": "C) समान प्रतिरूप का सिद्धांत (Principle of Uniform Pattern)",
+      "explanation": null
+    },
+    {
+      "question": "विकास के सिद्धांतों के संदर्भ में निम्न में से कौनसा वाक्य सही नहीं है?\nWhich of the following statements about the principles of development is not correct?",
+      "options": [
+        "A) विकास क्रमश: होता है।",
+        "B) विकास अधिगम और परिपक्वता दोनों का ही परिणाम है।",
+        "C) विकास क्रमबद्ध नहीं होता।",
+        "D) विकास के प्रत्येक चरण पर सामाजिक अपेक्षाएँ होती हैं।"
+      ],
+      "answer": "C) विकास क्रमबद्ध नहीं होता।",
+      "explanation": null
+    },
+    {
+      "question": "वृद्धि और विकास के बीच मुख्य अंतर क्या है? What is the main difference between growth and development?",
+      "options": [
+        "A) वृद्धि मात्रात्मक परिवर्तनों को संदर्भित करता है, जबकि विकास मात्रात्मक और गुणात्मक दोनों परिवर्तनों को शामिल करता है।",
+        "B) वृद्धि केवल मानसिक विकास से संबंधित है।",
+        "C) विकास परिपक्वता पर रुक जाता है।",
+        "D) वृद्धि और विकास पूर्णत: असंबंधित है।"
+      ],
+      "answer": "A) वृद्धि मात्रात्मक परिवर्तनों को संदर्भित करता है, जबकि विकास मात्रात्मक और गुणात्मक दोनों परिवर्तनों को शामिल करता है।",
+      "explanation": "वृद्धि मात्रात्मक परिवर्तनों को संदर्भित करता है, जबकि विकास मात्रात्मक और गुणात्मक दोनों परिवर्तनों को शामिल करता है।"
+    },
+    {
+      "question": "आनुवांशिकता और पर्यावरण के संबंध का वर्णन करने के लिए कौनसा गणितीय मॉडल उपयोग किया जाता है? Which mathematical model is used to describe the relationship between heredity and environment?",
+      "options": [
+        "A) जोड़ (Addition)",
+        "B) घटाव (Subtraction)",
+        "C) भाग (Division)",
+        "D) गुणा (Multiplication)"
+      ],
+      "answer": "D) गुणा (Multiplication)",
+      "explanation": "वंशानक्रम x वातावरण = विकास"
+    },
+    {
+      "question": "वंशानुक्रम और पर्यावरण की पारस्परिक निर्भरता क्या दर्शाते हैं? What does the interdependence of heredity and environment show?",
+      "options": [
+        "A) गुण केवल पर्यावरण द्वारा निर्धारित होते हैं।",
+        "B) गुण केवल वंशानुक्रम द्वारा निर्धारित होते हैं।",
+        "C) विकास को वंशानुक्रम और पर्यावरण दोनों प्रभावित करते हैं।",
+        "D) न तो वंशानुक्रम और न ही पर्यावरण विकास को प्रभावित करते हैं।"
+      ],
+      "answer": "C) विकास को वंशानुक्रम और पर्यावरण दोनों प्रभावित करते हैं।",
+      "explanation": "वंशानक्रम x वातावरण = विकास"
+    },
+    {
+      "question": "निम्न में से कौनसा कथन विकास के बारे में सत्य नहीं है?\nWhich of the following statements is not true about development?",
+      "options": [
+        "A) विकास अंत:क्रिया का फल है।",
+        "B) विकास एक व्यवस्थित श्रृंखला का अनुगामी है।",
+        "C) विकास एक व्यक्तिगत प्रक्रिया है",
+        "D) विकास विशिष्ट से सामान्य की ओर होता है।"
+      ],
+      "answer": "D) विकास विशिष्ट से सामान्य की ओर होता है।",
+      "explanation": "विकास हमेशा सामान्य से विशिष्ट की ओर होता है।"
+    },
+    {
+      "question": "एक बालक, जो कि शारीरिक रूप से कमजोर है, में\nसांवेगिक, सामाजिक एवं मानसिक विकास भी निम्न\nस्तरीय है। यह उदाहरण विकास के किस सिद्धांत को\nप्रदर्शित करता है ?",
+      "options": [
+        "A) एकीकरण का सिद्धांत (Principle of integration)",
+        "B) अन्तर्सम्बद्धता का सिद्धांत (Principle of interconnectedness)",
+        "C) निरन्तरता का सिद्धांत (Principle of continuity)",
+        "D) एकरूपता का सिद्धांत (Principle of uniformity)"
+      ],
+      "answer": "B) अन्तर्सम्बद्धता का सिद्धांत (Principle of interconnectedness)",
+      "explanation": "अन्तर्सम्बद्धता का सिद्धांत बताता है कि विकास के विभिन्न पहलू एक-दूसरे से जुड़े होते हैं।"
+    },
+    {
+      "question": "निम्नलिखित में से कौनसा सिद्धांत विकास से संबंधित\nनहीं है?\nWhich of the following principle is not related\nto development?",
+      "options": [
+        "A) विकास एक सतत्‌ प्रक्रिया है।",
+        "B) विकास अंतक्रिया का परिणाम है।",
+        "C) विकास के भिन्न पक्ष एक-दूसरे पर निर्भर नहीं करते हैं।",
+        "D) विकास सामान्य से विशिष्ट की ओर अग्रसर होता है।"
+      ],
+      "answer": "C) विकास के भिन्न पक्ष एक-दूसरे पर निर्भर नहीं करते हैं।",
+      "explanation": "विकास के विभिन्न पक्ष एक-दूसरे पर निर्भर करते हैं।"
+    },
+    {
+      "question": "बच्चे के विकास को अक्सर शारीरिक, संज्ञानात्मक,  लि\nभावनात्मक और सामाजिक जैसे तीन व्यापक क्षेत्रों में\nकहाँ तक संबंधित है?\nChild development is often classified into three\nbroad areas such as physical, cognitive,\nemotional and social?",
+      "options": [
+        "A) अन्य को प्रभावित किए बिना स्वतंत्र रूप से विकसित",
+        "B) एक एकीकृत और समग्र प्रकार में विकसित",
+        "C) आंशिक रूप से विकसित",
+        "D) बेतरतीब ढंग से विकसित"
+      ],
+      "answer": "B) एक एकीकृत और समग्र प्रकार में विकसित",
+      "explanation": "विकास एक एकीकृत और समग्र प्रकार में विकसित होता है।"
+    },
+    {
+      "question": "परिपक्वता जिसका दूसरा नाम है?",
+      "options": [
+        "A) क्षमता का विकास (Development of Ability)",
+        "B) बढती आयु (Increasing Age)",
+        "C) शारीरिक विकास (Physical Development)",
+        "D) मानसिक विकासहै। (Mental Development)"
+      ],
+      "answer": "A) क्षमता का विकास (Development of Ability)",
+      "explanation": "परिपक्वता क्षमता का विकास है।"
+    },
+    {
+      "question": "24Q. विकास अनुदै्ध्य दिशा सिर & पैर की ओर का अनुसरण करता है, विकास का यह सिद्धांत कहलाता है -\nDevelopment follows 8 longitudinal direction from\nhead to toe. This principle of development is called :",
+      "options": [
+        "A) एकीकरण का सिद्धांत (Principle of Integration)",
+        "B) अन्तर्सम्बद्धता का सिद्धांत (Principle of Interrelation)",
+        "C) निरन्तरता का सिद्धांत (Principle of Continuity)",
+        "D) एकरूपता का सिद्धांत (Principle of Uniformity)"
+      ],
+      "answer": "A) एकीकरण का सिद्धांत (Principle of Integration)",
+      "explanation": null
+    },
+    {
+      "question": "25Q. सिफैलोकौडल विकास नियम के अनुसार -",
+      "options": [
+        "A) पहले सिर के भाग फिर क्रमश: धड, हाथों और पैरों का विकास",
+        "B) पहले धड़, हाथों और पैरों का फिर सिर के भाग का विकास",
+        "C) सम्पूर्ण शरीर का समान विकास",
+        "D) व्यक्ति से व्यक्ति पर निर्भर"
+      ],
+      "answer": "A) पहले सिर के भाग फिर क्रमश: धड, हाथों और पैरों का विकास",
+      "explanation": null
+    },
+    {
+      "question": "26Q. विकास के सिद्धांतों के अनुसार \"मस्तकाधोमुखी विकास\" का क्या अर्थ है?\nAccording to the principles of development, what\nis the meaning of ''head-headed development'?",
+      "options": [
+        "A) विकास शरीर के निचले हस्से से सिर की ओर बढ़ता है।",
+        "B) विकास सिर से शुरु होता है और पैरों की ओर बढ़ता है।",
+        "C) विकास अंगों से शुरु होता है और अंदर की ओर बढ़ता है।",
+        "D) विकास का कोई विशिष्ट दिशा क्रम नहीं होता है।"
+      ],
+      "answer": "B) विकास सिर से शुरु होता है और पैरों की ओर बढ़ता है।",
+      "explanation": null
+    },
+    {
+      "question": "27Q. शुरू में एक बच्चा अपनी पूरी हथेली का उपयोग करके\nवस्तु को पकड़ता है। धीरे-धीरे बुद्धि और विकास के रूप\nमें बच्चा उंगलियों और अंगूठे का उपयोग वस्तु को\nउठाने के लिए करता है। इस प्रकार की प्रगति है-",
+      "options": [
+        "A) सिफेलोकौडाल प्रगति",
+        "B) प्रॉक्सिमोडिस्टल प्रगति",
+        "C) व्यापक से विशिष्ट कार्यवाई प्रगति",
+        "D) अनियमित प्रगति"
+      ],
+      "answer": "B) प्रॉक्सिमोडिस्टल प्रगति",
+      "explanation": null
+    },
+    {
+      "question": "28Q. निम्नलिखित विकास के सिद्धांतों का उनके सही वर्णन से मिलान कीजिए-\n\nसिद्धांत का नाम       सिद्धांत का वर्णन\n\n(अ) समीप-द्राभिमुख दिशा       1. सिर से पैर का क्रम\n\n(ब) सिर-पदाभिमुख दिशा        2. विभिन्‍न बच्चे भिन्न-भिन्न दर से बढ़ते हैं।\n\n(स) अंतर्वैयक्तिक भिननताएँ       3. किसी एक बच्चे के विकास की दर,\nविकास एक क्षेत्र की अपेक्षा दूसरे से\nभिन्न हो सकती है।\n\n(द) अतरावैयक्तिक भिन्‍्नताएँ         4. शरीर के केन्द्र से बाहर की ओर वृद्धि\n\nअ बस द     अ बस द",
+      "options": [
+        "A) 4 1 2 3",
+        "B) 3 4 2 1",
+        "C) 1 2 3 4",
+        "D) 4 2 1 3"
+      ],
+      "answer": "A) 4 1 2 3",
+      "explanation": null
+    },
+    {
+      "question": "29Q. कौनसा सूत्र सही है -",
+      "options": [
+        "A) परिपक्वता + अधिगम = विकास",
+        "B) परिपक्वता x अधिगम = विकास",
+        "C) परिपक्वता + विकास अधिगम",
+        "D) विकास + अधिगम = परिपक्वता"
+      ],
+      "answer": "B) परिपक्वता x अधिगम = विकास",
+      "explanation": null
+    },
+    {
+      "question": "निम्न में से कौन-सा दिये गये कथन का सही वर्णन करता है -\n\"अत्यन्त प्रतिभाशाली माता-पिता की संतान के अपने\nमाता-पिता की अपेक्षा कम प्रतिभाशाली होने की प्रवृत्ति\nतथा अत्यन्त निम्न कोटि के\nबालकों में कम निम्न कोटि होने की तुलनात्मक प्रवृत्ति।\"",
+      "options": [
+        "A) पूर्वावर्तन (Retrocession)",
+        "B) प्रत्यागमन (Regression)",
+        "C) वंशानुक्रम (Inheritance)",
+        "D) प्रवर्धन (Amplification)"
+      ],
+      "answer": "B) प्रत्यागमन (Regression)",
+      "explanation": "N/A"
+    },
+    {
+      "question": "निम्न में से कौनसा वंशानुक्रम का नियम नहीं है?\nWhich of the following is not 8 law of heredity?",
+      "options": [
+        "A) समानता (Similarity)",
+        "B) भिन्‍नता (Variation)",
+        "C) प्रत्यागमन (Regression)",
+        "D) अभिप्रेरणा (Motivation)"
+      ],
+      "answer": "D) अभिप्रेरणा (Motivation)",
+      "explanation": "N/A"
+    },
+    {
+      "question": "वंशानुक्रम के किस नियम के अनुसार प्रतिभाशाली\nमाता-पिता के कम प्रतिभाशाली सन्तान की प्रवृत्ति\nऔर निम्न कोटि के माता-पिता से कम निम्न कोट का\nसन्तान होने की प्रवृत्ति होती है?",
+      "options": [
+        "A) भिननता का नियम (Law of Variation)",
+        "B) प्रत्यागमन का नियम (Law of Regression)",
+        "C) जीवसांख्यिकी का नियम (Law of Biometry)",
+        "D) बीजकोष का निरन्तरता (Law of Continuity of Germplasm)"
+      ],
+      "answer": "B) प्रत्यागमन का नियम (Law of Regression)",
+      "explanation": "N/A"
+    },
+    {
+      "question": "निम्नलिखित में से कौनसा आनुवंशिकता का सामान्य नियम नहीं है?\nWhich of the following is not 8 general law of heredity?",
+      "options": [
+        "A) प्रगति (Progress)",
+        "B) रूपान्तर (Variation)",
+        "C) प्रतीपगमन (Regression)",
+        "D) जैसे पैदा होता है (Like begets like)"
+      ],
+      "answer": "A) प्रगति (Progress)",
+      "explanation": "N/A"
+    },
+    {
+      "question": "मनुष्य जीवन का आरम्भ मूलतः: घटित है - Human life basically begins with :",
+      "options": [
+        "A) दो कोष (Two cells)",
+        "B) केवल एक कोष (Only one cell)",
+        "C) कई कोष (Many cells)",
+        "D) कोई कोष नहीं (No cell)"
+      ],
+      "answer": "B) केवल एक कोष (Only one cell)",
+      "explanation": "Human life begins with the fusion of sperm and egg, resulting in a single cell called a zygote."
+    },
+    {
+      "question": "मादा युग्मक या अण्डाणु में निम्नलिखित में से कया पाया जाता है? What is found in the female gamete or ovum?",
+      "options": [
+        "A) केवल वाई गुणसूत्र (Only Y chromosome)",
+        "B) केवल एक्स गुणसूत्र (Only X chromosome)",
+        "C) एक्स और वाई गुणसूत्र (X and Y chromosomes)",
+        "D) केवल लिंगसूत्र (Only sex chromosome)"
+      ],
+      "answer": "B) केवल एक्स गुणसूत्र (Only X chromosome)",
+      "explanation": "Female gametes (ovum) contain only the X chromosome."
+    },
+    {
+      "question": "आनुवंशिकता की इकाई है - The unit of heredity is :",
+      "options": [
+        "A) क्रोमोसोम (Chromosome)",
+        "B) निषेचित अंडा (Fertilized egg)",
+        "C) जीन (Gene)",
+        "D) युग्मज (Zygote)"
+      ],
+      "answer": "C) जीन (Gene)",
+      "explanation": "The gene is the basic unit of heredity."
+    },
+    {
+      "question": "सभी मानवों में ...... गुणसूत्र / क्रोमोसोम होते है? All humans have ...... chromosomes?",
+      "options": [
+        "A) 22",
+        "B) 44",
+        "C) 23",
+        "D) 46"
+      ],
+      "answer": "D) 46",
+      "explanation": "All humans have 46 chromosomes, arranged in 23 pairs."
+    },
+    {
+      "question": "न्यूक्लिक एसिड डी.एन.ए. का पूरा नाम है - The full name of nucleic acid DNA is :",
+      "options": [
+        "A) ड्यूअल न्यूक्लिक एसिड (Dual Nucleic Acid)",
+        "B) डीऑक्सी न्यूक्लिक एसिड (Deoxy Nucleic Acid)",
+        "C) डेवलेप्ड न्यूक्लिक एसिड (Developed Nucleic Acid)",
+        "D) डीऑक्सीराइबोन्यूक्लिक एसिड (Deoxyribonucleic Acid)"
+      ],
+      "answer": "D) डीऑक्सीराइबोन्यूक्लिक एसिड (Deoxyribonucleic Acid)",
+      "explanation": "The full name of DNA is Deoxyribonucleic Acid."
+    },
+    {
+      "question": "जीन्स का जोड़ा, जो विशेष गुणसूत्र पर एक विशिष्ट स्थान अधिगृहित करता है तथा समान गुण को नियंत्रित करता है, कहा जाता है। A pair of genes that occupy 8 specific position on 8 chromosome and control the same trait is called —",
+      "options": [
+        "A) कार्योटाइप (Karyotype)",
+        "B) आ.एन.ए. (RNA)",
+        "C) ऐलील (Allele)",
+        "D) आटोसॉम्स्‌ (Autosomes)"
+      ],
+      "answer": "C) ऐलील (Allele)",
+      "explanation": "A pair of genes that control the same trait is called an allele."
+    },
+    {
+      "question": "एक व्यक्ति की दिखाई देने वाली दैहिक तथा मनोवैज्ञानिक विशेषताओं को ........ के रूप में परिभाषित किया जाता है। The physical and psychological characteristics of a person are defined as ........",
+      "options": [
+        "A) प्रोटोटाइप (Prototype)",
+        "B) कार्योटाइप (Karyotype)",
+        "C) फीनोटाइप (Phenotype)",
+        "D) जीनोटाइप (Genotype)"
+      ],
+      "answer": "C) फीनोटाइप (Phenotype)",
+      "explanation": "The observable characteristics of a person are known as their phenotype."
+    },
+    {
+      "question": "एक बालक की भूरी आँखें हैं। उसके जुड़वा भाई की नीली आँखें हैं। इस जानकारी से एक व्यक्ति यह निर्णय लेता है कि दोनों बालक - A boy has brown eyes. His twin brother has blue eyes. From this information, one can decide that the two boys are :",
+      "options": [
+        "A) अमयमज (Monozygotic)",
+        "B) बन्ध-यमज (Dizygotic)",
+        "C) असामान्य यमज (Abnormal twins)",
+        "D) संयुक्त यमज (Conjoined twins)"
+      ],
+      "answer": "B) बन्ध-यमज (Dizygotic)",
+      "explanation": "Twins with different eye colors are dizygotic (fraternal) twins."
+    },
+    {
+      "question": "डाउन संलक्षण का कारण है - The cause of Down Syndrome is :",
+      "options": [
+        "A) त्रिगुणसूत्रता-20 (Trisomy-20)",
+        "B) त्रिगुणसूत्रता-21 (Trisomy-21)",
+        "C) XXX गुणसूत्र (XXX Chromosome)",
+        "D) त्रिगुणसूत्रता-22 (Trisomy-22)"
+      ],
+      "answer": "B) त्रिगुणसूत्रता-21 (Trisomy-21)",
+      "explanation": "Down syndrome is caused by Trisomy-21, where there is an extra copy of chromosome 21."
+    },
+    {
+      "question": "ट्राइसोमी-21 को कहा जाता है - Trisomy-21 is called :",
+      "options": [
+        "A) क्लाइनफेल्टर संल क्षण (Klinefelter Syndrome)",
+        "B) सिकल सेल रोग (Sickle Cell Disease)",
+        "C) टर्नर संलक्षण (Turner Syndrome)",
+        "D) डाउन संलक्षण (Down Syndrome)"
+      ],
+      "answer": "D) डाउन संलक्षण (Down Syndrome)",
+      "explanation": "Trisomy-21 is also known as Down Syndrome."
+    },
+    {
+      "question": "कौनसा रोग वंशानुगत है - Which disease is hereditary :",
+      "options": [
+        "A) ए. डी. एच. डी (ADHD)",
+        "B) फीनाइलकिटोनूरिया (Phenylketonuria)",
+        "C) पारकिन्‍्सन्स (Parkinson’s)",
+        "D) एच.आई.वी.-एड्स (HIV-AIDS)"
+      ],
+      "answer": "B) फीनाइलकिटोनूरिया (Phenylketonuria)",
+      "explanation": "Phenylketonuria is a hereditary metabolic disorder."
+    },
+    {
+      "question": "निम्नलिखित में कौन-सा विकास का सिद्धांत नहीं है?\nWhich of the following is not a principle of development?",
+      "options": [
+        "A) विकास जीवनपर्यन्त होता है।",
+        "B) विकास परिवर्त्य होता है।",
+        "C) विकास आनुवांशिकता एवं पर्यावरण दोनों के द्वारा प्रभावित होता है।",
+        "D) विकास सार्वभौमिक है तथा सांस्कृतिक संदर्भ इसे प्रभावित नहीं करते।"
+      ],
+      "answer": "D) विकास सार्वभौमिक है तथा सांस्कृतिक संदर्भ इसे प्रभावित नहीं करते।",
+      "explanation": "विकास सार्वभौमिक नहीं है और सांस्कृतिक संदर्भ इसे प्रभावित करते हैं।"
+    },
+    {
+      "question": "वृद्धि तथा विकास के दो प्रमुख कारण ....... तथा\nThe two main reasons for growth and development are ....... and .......",
+      "options": [
+        "A) अधिगम एवं वातावरण",
+        "B) शिक्षण एवं वातावरण",
+        "C) परिपक्वता एवं अधिगम",
+        "D) अभ्यास एवं अनुभव"
+      ],
+      "answer": "C) परिपक्वता एवं अधिगम",
+      "explanation": "परिपक्वता और अधिगम वृद्धि तथा विकास के दो प्रमुख कारण हैं।"
+    },
+    {
+      "question": "निम्नलिखित में कौन-सा मानव शरीर तंत्र (संवेगों, कार्यों एवं विचारों की) वैयक्तिक वृद्धि एवं विकास को प्रभावित करता है?\nWhich of the following affects the individual growth and development of human body system (emotions, functions and thoughts)?",
+      "options": [
+        "A) तंत्रिका तंत्र (Nervous System)",
+        "B) शारीरिक विकृति (Physical deformity)",
+        "C) अंत:स्त्रावी ग्रंथियाँ (Endocrine glands)",
+        "D) दोषपूर्ण शारीरिक बनावट (Defective physical structure)"
+      ],
+      "answer": "A) तंत्रिका तंत्र (Nervous System)",
+      "explanation": "तंत्रिका तंत्र (Nervous System) मानव शरीर तंत्र (संवेगों, कार्यों एवं विचारों की) वैयक्तिक वृद्धि एवं विकास को प्रभावित करता है।"
+    },
+    {
+      "question": "\"बीसवीं शताब्दी को बालक की शताब्दी कहा जाता है।\" यह परिभाषा दी है -",
+      "options": [
+        "A) मुरे (Murray)",
+        "B) एडलर (Adler)",
+        "C) क्रो व क्रो (Crow & Crow)",
+        "D) जे. बी. वाटसन (J. 8. Watson)"
+      ],
+      "answer": "C) क्रो व क्रो (Crow & Crow)",
+      "explanation": "क्रो एवं क्रो ने 20वीं सदी को बच्चों की सदी कहा है।"
+    },
+    {
+      "question": "नवजात शिशु का आकार एवं भार कितना होता है?",
+      "options": [
+        "A) 19.6 इंच, 7.8 पौंड",
+        "B) 19.8 इंच, 7.7 पौंड",
+        "C) 19.5 इंच, 7.5 पौंड",
+        "D) 19.4 इंच, 7.4 पौंड"
+      ],
+      "answer": "C) 19.5 इंच, 7.5 पौंड",
+      "explanation": "जन्म के पश्चात् नवजात शिशु का आकार 19.5 इंच होता है व भार 7.5 पौंड होता है।"
+    },
+    {
+      "question": "पूर्व बाल्यावस्था की आयु अवधि कितनी होती है?",
+      "options": [
+        "A) जन्म से तीन वर्ष तक",
+        "B) 7 वर्ष से 12 वर्ष तक",
+        "C) 4 वर्ष से 6 वर्ष तक",
+        "D) 13 वर्ष से 18 वर्ष तक"
+      ],
+      "answer": "C) 4 वर्ष से 6 वर्ष तक",
+      "explanation": "पूर्व बाल्यावस्था की आयु अवधि 4 वर्ष से 6 वर्ष तक होती है।"
+    },
+    {
+      "question": ".......... की अवस्था तक बालक की दृष्टि एवं श्रवण इन्द्रियाँ पूर्ण विकसित हो चुकती हैं?",
+      "options": [
+        "A) 3 अथवा 4 वर्ष",
+        "B) 6 अथवा 7 वर्ष",
+        "C) 8 अथवा 9 वर्ष",
+        "D) इनमें से कोई नहीं"
+      ],
+      "answer": "A) 3 अथवा 4 वर्ष",
+      "explanation": "3 अथवा 4 वर्ष की अवस्था तक बालक की दृष्टि एवं श्रवण इन्द्रियाँ पूर्ण विकसित हो चुकती हैं।"
+    },
+    {
+      "question": "तर्क, जिज्ञासा तथा निरीक्षण शक्ति का विकास होता है -",
+      "options": [
+        "A) 7 वर्ष",
+        "B) 11 वर्ष",
+        "C) 9 वर्ष",
+        "D) 6 वर्ष"
+      ],
+      "answer": "B) 11 वर्ष",
+      "explanation": "तर्क, जिज्ञासा तथा निरीक्षण शक्ति का विकास 11 वर्ष की आयु में होता है।"
+    },
+    {
+      "question": "बालक किस उम्र में ज्योमितीय चित्र (आकृति) बनाना प्रारम्भ कर देता है?",
+      "options": [
+        "A) 2 वर्ष",
+        "B) 3 वर्ष",
+        "C) 4 वर्ष",
+        "D) 5 वर्ष"
+      ],
+      "answer": "C) 4 वर्ष",
+      "explanation": "बालक 4 वर्ष की उम्र में ज्योमितीय चित्र (आकृति) बनाना प्रारम्भ कर देता है।"
+    },
+    {
+      "question": "जन्म के समय, बालक के सिर और उसके शरीर की लम्बाई का अनुपात होता है -",
+      "options": [
+        "A) 1/8",
+        "B) 1/4",
+        "C) 1/2",
+        "D) 3/4"
+      ],
+      "answer": "B) 1/4",
+      "explanation": "जन्म के समय, बालक के सिर और उसके शरीर की लम्बाई का अनुपात 1/4 होता है।"
+    },
+    {
+      "question": "जन्म के समय एक नवजात का सिर अपने शरीर की कुल लम्बाई के कितने प्रतिशत रहता है?",
+      "options": [
+        "A) 15%",
+        "B) 25%",
+        "C) 40%",
+        "D) 50%"
+      ],
+      "answer": "B) 25%",
+      "explanation": "जन्म के समय एक नवजात का सिर अपने शरीर की कुल लम्बाई का 25% रहता है।"
+    },
+    {
+      "question": "विकास के किस काल में बालक की वामहस्तता की आदत को दक्षिणहस्तता में बदला जा सकता है -",
+      "options": [
+        "A) बाल्यकाल",
+        "B) शैशवकाल",
+        "C) विकास के किसी भी काल में",
+        "D) किशोरकाल"
+      ],
+      "answer": "A) बाल्यकाल",
+      "explanation": "बाल्यकाल में बालक की वामहस्तता की आदत को दक्षिणहस्तता में बदला जा सकता है।"
+    },
+    {
+      "question": "एक बालक कक्षा में पेन्सिल पकड़कर लिखने में तथा पुस्तक के पेज पलटने में अक्षम है। इस परिस्थिति में अध्यापक द्वारा उसके हस्त नियंत्रण में सुधार करने हेतु निम्न में से कौन-सी गतिविधियाँ संचालित की जानी चाहिए?\n1. कागज को चरमराना          2. दौड़\n3. तैराकी                            4. स्पंज को दबोचना",
+      "options": [
+        "A) 1, 2, 3 एवं 4",
+        "B) 1, 3 एवं 5",
+        "C) 1 एवं 4",
+        "D) केवल 1"
+      ],
+      "answer": "C) 1 एवं 4",
+      "explanation": "कागज को चरमराना और स्पंज को दबोचना गतिविधियाँ बालक के हस्त नियंत्रण में सुधार करने में सहायक हैं।"
+    },
+    {
+      "question": "निम्न में से कौन-सा संवेग शैशवावस्था के प्रारम्भिक काल में नहीं पाया जाता है?",
+      "options": [
+        "A) क्रोध",
+        "B) खुशी",
+        "C) भय",
+        "D) प्रेम"
+      ],
+      "answer": "C) भय",
+      "explanation": "भय संवेग शैशवावस्था के प्रारम्भिक काल में नहीं पाया जाता है।"
+    },
+    {
+      "question": "जायसवाल के अनुसार, इनमें से किसे सामाजिक संवेग के रूप में वर्गीकृत नहीं किया गया है?",
+      "options": [
+        "A) प्रेम",
+        "B) सम्मान",
+        "C) सहानुभूति",
+        "D) क्रोध"
+      ],
+      "answer": "D) क्रोध",
+      "explanation": "जायसवाल के अनुसार, क्रोध को सामाजिक संवेग के रूप में वर्गीकृत नहीं किया गया है।"
+    },
+    {
+      "question": "निम्नलिखित में से कौन-सी बचपन की विशेषता नहीं है?",
+      "options": [
+        "A) प्राकू-टोली आयु",
+        "B) अनुकरणीय आयु",
+        "C) सवाल करने की आयु",
+        "D) खिलौना आयु"
+      ],
+      "answer": "C) सवाल करने की आयु",
+      "explanation": "सवाल करने की आयु बचपन की विशेषता नहीं है।"
+    },
+    {
+      "question": "शैशवावस्था की विशेषता नहीं है?",
+      "options": [
+        "A) सीखने की प्रक्रिया से तीव्रता",
+        "B) जिज्ञासा की प्रवृत्ति",
+        "C) अनुकरण द्वारा सीखने की प्रवृत्ति",
+        "D) चिन्तन प्रवृत्ति"
+      ],
+      "answer": "D) चिन्तन प्रवृत्ति",
+      "explanation": "चिन्तन प्रवृत्ति शैशवावस्था की विशेषता नहीं है।"
+    },
+    {
+      "question": "शैशवावस्था होती है -",
+      "options": [
+        "A) पाँच वर्ष तक",
+        "B) बारह वर्ष तक",
+        "C) 21 वर्ष तक",
+        "D) इनमें से कोई भी नहीं"
+      ],
+      "answer": "A) पाँच वर्ष तक",
+      "explanation": "शैशवावस्था पाँच वर्ष तक होती है।"
+    },
+    {
+      "question": "निम्न में से कौन-सी शैशवावस्था की विशेषता नहीं है?",
+      "options": [
+        "A) शारीरिक विकास में तीव्रता (Rapid physical development)",
+        "B) दूसरों पर निर्भरता (Dependence on others)",
+        "C) मानसिक क्रियाओं में तीघव्रता (Rapidity in mental functions)",
+        "D) नैतिकता की पूर्णता (Completeness of morality)"
+      ],
+      "answer": "D) नैतिकता की पूर्णता (Completeness of morality)",
+      "explanation": "शैशवावस्था में नैतिकता का पूर्ण विकास नहीं होता है।"
+    },
+    {
+      "question": "शेशवकाल को जन्म से पाँच वर्ष की आयु तक किसने माना?",
+      "options": [
+        "A) रॉस (Ross)",
+        "B) कालसनिक (Kalsonik)",
+        "C) सिली (Seely)",
+        "D) अर्नेस्ट जोंस (Ernest Jones)"
+      ],
+      "answer": "B) कालसनिक (Kalsonik)",
+      "explanation": "कालसनिक ने शैशवकाल को जन्म से पाँच वर्ष की आयु तक माना।"
+    },
+    {
+      "question": "वृद्धि सबसे अधिक किस काल में होती है?",
+      "options": [
+        "A) शैशवकाल (Infancy)",
+        "B) बाल्यावस्था (Childhood)",
+        "C) प्रौढ़ावस्था (Adulthood)",
+        "D) उपर्यक्त सभी (All of the above)"
+      ],
+      "answer": "A) शैशवकाल (Infancy)",
+      "explanation": "शैशवकाल में वृद्धि सबसे अधिक होती है।"
+    },
+    {
+      "question": "किस आयु में सामान्य बालक वर्ण एवं अक्षरों को लिखना आरम्भ कर देता है?",
+      "options": [
+        "A) 8 से 10 वर्ष (8-10 years)",
+        "B) 6 से 8 वर्ष (6-8 years)",
+        "C) 1 से 3 वर्ष (1-3 years)",
+        "D) 4 से 5 वर्ष (4-5 years)"
+      ],
+      "answer": "D) 4 से 5 वर्ष (4-5 years)",
+      "explanation": "सामान्य बालक 4 से 5 वर्ष की आयु में वर्ण एवं अक्षरों को लिखना आरम्भ कर देता है।"
+    },
+    {
+      "question": "शैशवावस्था में शरीर में कुल कितनी अस्थियाँ पाई जाती हैं?",
+      "options": [
+        "A) 206",
+        "B) 270",
+        "C) 210",
+        "D) 260"
+      ],
+      "answer": "B) 270",
+      "explanation": "शैशवावस्था में शरीर में कुल 270 अस्थियाँ पाई जाती हैं।"
+    },
+    {
+      "question": "ज्यादातर बच्चे प्रथम सार्थक शब्द किस उम्र में बोलते हैं?",
+      "options": [
+        "A) 3 महीने (3 months)",
+        "B) 6 महीने (6 months)",
+        "C) 35-40 महीने (35-40 months)",
+        "D) 10-13 महीने (10-13 months)"
+      ],
+      "answer": "D) 10-13 महीने (10-13 months)",
+      "explanation": "ज्यादातर बच्चे 10-13 महीने की उम्र में प्रथम सार्थक शब्द बोलते हैं।"
+    },
+    {
+      "question": "दूसरे वर्ष के अंत तक शिशु का शब्द भण्डार हो जाता है -",
+      "options": [
+        "A) 300 शब्द (300 words)",
+        "B) 200 शब्द (200 words)",
+        "C) 100 शब्द (100 words)",
+        "D) 250 शब्द (250 words)"
+      ],
+      "answer": "D) 250 शब्द (250 words)",
+      "explanation": "दूसरे वर्ष के अंत तक शिशु का शब्द भण्डार 250 शब्द हो जाता है।"
+    },
+    {
+      "question": "शिशु भाषा को सर्वप्रथम किसके लिए उपयोग करता है?",
+      "options": [
+        "A) सृजनात्मक (Creative)",
+        "B) अभिव्यक्ति (Expression)",
+        "C) अनुकरण (Imitation)",
+        "D) तीनों के लिए (For all three)"
+      ],
+      "answer": "B) अभिव्यक्ति (Expression)",
+      "explanation": "शिशु भाषा को सर्वप्रथम अभिव्यक्ति के लिए उपयोग करता है।"
+    },
+    {
+      "question": "विकास की कौन-सी अवस्था “प्रश्न की अवस्था” भी कहलाती है?",
+      "options": [
+        "A) शैशवावस्था (Infancy)",
+        "B) पूर्व बाल्यावस्था (Early childhood)",
+        "C) बाल्यावस्था (Childhood)",
+        "D) उत्तर बाल्यावस्था (Late childhood)"
+      ],
+      "answer": "B) पूर्व बाल्यावस्था (Early childhood)",
+      "explanation": "पूर्व बाल्यावस्था को “प्रश्न की अवस्था” भी कहा जाता है।"
+    },
+    {
+      "question": "6 से 10 वर्ष की आयु में बालक रुचि लेना प्रारम्भ करते हैं - Children between the ages of 6 to 10 years begin to take interest in :",
+      "options": [
+        "A) धर्म में (Religion)",
+        "B) मानव शरीर में (Human body)",
+        "C) यौन संबंधों W (Sexual relations)",
+        "D) विद्यालय में (School)"
+      ],
+      "answer": "D) विद्यालय में (School)",
+      "explanation": "6 से 10 वर्ष की आयु में बालक विद्यालय में रुचि लेना प्रारम्भ करते हैं।"
+    },
+    {
+      "question": "बाल्यावस्था को 'मिथ्या परिपक्वता' का काल किसने माना है? Who considered childhood 85 the period of 'Pseudo-maturity'?",
+      "options": [
+        "A) किलपैट्रिक (Kilpatrick)",
+        "B) बेंथम (Bentham)",
+        "C) कोल व ब्रूस (Cole & Bruce)",
+        "D) रॉस (Ross)"
+      ],
+      "answer": "D) रॉस (Ross)",
+      "explanation": "रॉस ने बाल्यावस्था को 'मिथ्या परिपक्वता' का काल माना है।"
+    },
+    {
+      "question": "वैचारिक क्रिया अवस्था कौन-सी है? Which is the stage of concrete operations?",
+      "options": [
+        "A) जन्म से 2 वर्ष (Birth ५0 2 years)",
+        "B) 2 वर्ष से 7 वर्ष (2-7 years)",
+        "C) 7 वर्ष से 12 वर्ष (7-12 years)",
+        "D) 12 वर्ष से 15 वर्ष (12-15 years)"
+      ],
+      "answer": "C) 7 वर्ष से 12 वर्ष (7-12 years)",
+      "explanation": "वैचारिक क्रिया अवस्था 7 वर्ष से 12 वर्ष है।"
+    },
+    {
+      "question": "T परिपक्वता काल होता है - The period of pseudo-maturity is :",
+      "options": [
+        "A) किशोरावस्था (Adolescence)",
+        "B) शैशवावस्था (Infancy)",
+        "C) पूर्व बाल्यावस्था (Early childhood)",
+        "D) उत्तर बाल्यावस्था (Late childhood)"
+      ],
+      "answer": "D) उत्तर बाल्यावस्था (Late childhood)",
+      "explanation": "उत्तर बाल्यावस्था परिपक्वता काल होता है।"
+    },
+    {
+      "question": "किस अवस्था में बालक को सरल कहानियों के द्वारा नैतिक शिक्षा देना प्रारम्भ कर देना चाहिए? In which stage should a child be given moral education through simple stories?",
+      "options": [
+        "A) बाल्यावस्था (Childhood)",
+        "B) प्रौढ़ावस्था (Adulthood)",
+        "C) शैशवावस्था (Infancy)",
+        "D) किशोरावस्था (Adolescence)"
+      ],
+      "answer": "A) बाल्यावस्था (Childhood)",
+      "explanation": "बाल्यावस्था में बालक को सरल कहानियों के द्वारा नैतिक शिक्षा देना प्रारम्भ कर देना चाहिए।"
+    },
+    {
+      "question": "7-8 वर्ष के बच्चे सामाजिक मानदण्डों के आधार पर अच्छे-बुरे में भेद करने लगते हैं। यह बाल्यावस्था का कौन-सा सामाजिक विकास है? Children aged 7-8 years begin to distinguish between good and bad based on social norms. This is which type of social development in childhood?",
+      "options": [
+        "A) नैतिक विकास (Moral development)",
+        "B) चारित्रिक विकास (Character development)",
+        "C) रूचियों में परिवर्तन का विकास",
+        "D) कोई नहीं (None)"
+      ],
+      "answer": "A) नैतिक विकास (Moral development)",
+      "explanation": "7-8 वर्ष के बच्चे सामाजिक मानदण्डों के आधार पर अच्छे-बुरे में भेद करने लगते हैं। यह बाल्यावस्था का नैतिक विकास है।"
+    },
+    {
+      "question": "विकास की किस अवस्था को कोल तथा ब्रूस ने 'संवेगात्मक विकास का अनोखा काल' कहा है? Which stage of development was called the “unique period of emotional development” by Cole & Bruce?",
+      "options": [
+        "A) बाल्यावस्था (Childhood)",
+        "B) शैशवावस्था (Infancy)",
+        "C) किशोरावस्था (Adolescence)",
+        "D) प्रौढ़ावस्था (Adulthood)"
+      ],
+      "answer": "A) बाल्यावस्था (Childhood)",
+      "explanation": "बाल्यावस्था को कोल तथा ब्रूस ने 'संवेगात्मक विकास का अनोखा काल' कहा है।"
+    },
+    {
+      "question": "कौन-सी अवस्था में बच्चों को हस्तशिल्प, औजारों का प्रयोग, खिलौने बनाना, बागवानी आदि की शिक्षा देनी चाहिए? In which stage should children 9 taught crafts, use of tools, toy-making, gardening, etc.?",
+      "options": [
+        "A) शैशवावस्था (Infancy)",
+        "B) बाल्यावस्था (Childhood)",
+        "C) किशोरावस्था (Adolescence)",
+        "D) Wﬁ'ﬁﬁ\"ﬁiﬁ? नहीं (None of these)"
+      ],
+      "answer": "B) बाल्यावस्था (Childhood)",
+      "explanation": "बाल्यावस्था में बच्चों को हस्तशिल्प, औजारों का प्रयोग, खिलौने बनाना, बागवानी आदि की शिक्षा देनी चाहिए।"
+    },
+    {
+      "question": "हार्नी के अनुसार मौलिक दुच्धिंता (basic anxiety) का संप्रत्यय विकसित होता है - According to Horney, the concept of basic anxiety develops in :",
+      "options": [
+        "A) बाल्यावस्था (Childhood)",
+        "B) किशोरावस्था (Adolescence)",
+        "C) वयस्कावस्था (Adulthood)",
+        "D) वृद्धावस्था (010 age)"
+      ],
+      "answer": "A) बाल्यावस्था (Childhood)",
+      "explanation": "हार्नी के अनुसार मौलिक दुच्धिंता (basic anxiety) का संप्रत्यय बाल्यावस्था में विकसित होता है।"
+    },
+    {
+      "question": "निम्न में से कौन-सा विकासात्मक कार्य उत्तर बाल्यावस्था के अन्तर्गत नहीं है? Which of the following is not 8 developmental task of late childhood?",
+      "options": [
+        "A) खेलों के लिए आवश्यक शारीरिक कुशलताएँ सीखना",
+        "B) पुरूषोचित या ख्रियोचित सामाजिक भूमिकाओं को प्राप्त करना",
+        "C) वैयक्तिक आत्मनिर्भरता प्राप्त करना",
+        "D) अपने हम उम्र बालकों के साथ रहना सीखना"
+      ],
+      "answer": "B) पुरूषोचित या ख्रियोचित सामाजिक भूमिकाओं को प्राप्त करना",
+      "explanation": "पुरूषोचित या ख्रियोचित सामाजिक भूमिकाओं को प्राप्त करना उत्तर बाल्यावस्था के अन्तर्गत नहीं है।"
+    },
+    {
+      "question": "दल या गैंग का सदस्य होने से समाजीकरण उत्तर बाल्यावस्था में बेहतर होता है। निम्न में से कौन-सा कथन इस विचार के विपरीत है? Being 8 member of a group or gang improves socialization in late childhood. Which of the following statements goes against this idea?",
+      "options": [
+        "A) वयस्कों पर निर्भर न होकर सीखता है",
+        "B) जिम्मेदारियों को निभाना सीखता है",
+        "C) अपने समूह के प्रति वफादार होना सीखता है",
+        "D) छोटी-छोटी बातों पर झगड़ा करते हुये, अपने गैंग से सदस्यों से लड़ाई मोल लेता है।"
+      ],
+      "answer": "D) छोटी-छोटी बातों पर झगड़ा करते हुये, अपने गैंग से सदस्यों से लड़ाई मोल लेता है।",
+      "explanation": "छोटी-छोटी बातों पर झगड़ा करते हुये, अपने गैंग से सदस्यों से लड़ाई मोल लेना इस विचार के विपरीत है कि दल या गैंग का सदस्य होने से समाजीकरण उत्तर बाल्यावस्था में बेहतर होता है।"
+    },
+    {
+      "question": "हार्नी के अनुसार मौलिक दुच्धिंता (basic anxiety) का संप्रत्यय विकसित होता है - According to Horney, the concept of basic anxiety develops in :",
+      "options": [
+        "A) बाल्यावस्था (Childhood)",
+        "B) किशोरावस्था (Adolescence)",
+        "C) वयस्कावस्था (Adulthood)",
+        "D) वृद्धावस्था (010 age)"
+      ],
+      "answer": "A) बाल्यावस्था (Childhood)",
+      "explanation": "हार्नी के अनुसार मौलिक दुच्धिंता (basic anxiety) का संप्रत्यय बाल्यावस्था में विकसित होता है।"
+    },
+    {
+      "question": "वय सन्धि काल में निम्न में से कौन बाह्म अभिव्यक्ति नहीं है ?",
+      "options": [
+        "A) प्रभुता/सत्ता के विपरीत विरोध (Opposition ५0 authority/power)",
+        "B) अशान्ति (Restlessness)",
+        "C) आत्मनिर्भरता के प्रति आग्रही (Insistence on self-reliance)",
+        "D) सक्रिय खेलों के स्थान बैठे रह कर खेलना अधिक पसंद (Prefers sedentary games instead of active play)"
+      ],
+      "answer": "D) सक्रिय खेलों के स्थान बैठे रह कर खेलना अधिक पसंद (Prefers sedentary games instead of active play)",
+      "explanation": "The question asks which is NOT an external expression. Opposition to authority, restlessness and insistence on self-reliance are external expressions."
+    },
+    {
+      "question": "निम्न में से कौन-सा कथन मिडिल स्कूल स्तर के विद्यार्थियों के विकास से सहमति नहीं रखता ?",
+      "options": [
+        "A) सामाजिक व्यवहार I समवयस्क समूह के आदर्शों से प्रभावित होता है।",
+        "B) इस अवस्था में अधिकांश बालक तीघ्र गति से वृद्धि प्राप्त नहीं करते",
+        "C) बौद्धिक एवं सामाजिक व्यवहार पर स्व-प्रभावित का महत्वपूर्ण प्रभाव होता है।",
+        "D) अधिकांश विद्यार्थी विशेष रूप से स्वकेन्द्रित हो जाते हैं।"
+      ],
+      "answer": "D) अधिकांश विद्यार्थी विशेष रूप से स्वकेन्द्रित हो जाते हैं।",
+      "explanation": "The question asks which statement does not agree with the development of middle school students. While some self-focus exists, becoming 'particularly self-centered' is not a universally agreed upon characteristic."
+    },
+    {
+      "question": "'किशोर प्रौढ़ों को मार्ग में बाधा समझता है, जो उसे अपनी स्वतंत्रता का लक्ष्य प्राप्त करने से रोकते हैं।' यह कथन किसका है 2",
+      "options": [
+        "A) रॉस (Ross)",
+        "B) कॉलसनिक (Kolesnik)",
+        "C) वेलेंटाइन (Valentine)",
+        "D) विग व हंट (Bigg & Hunt)"
+      ],
+      "answer": "A) रॉस (Ross)",
+      "explanation": "The question asks whose statement is 'The adolescent considers adults as obstacles...'. According to the text, the correct answer is Ross."
+    },
+    {
+      "question": "\"ग्यारह या बारह वर्ष की आयु में बालक की नसों में ज्वार उठना शुरू हो जाता 81\" यह कथन किशोरावस्था के लिये किस कमेटी ने कहा था ?",
+      "options": [
+        "A) राममूर्ति कमेटी (Ramamurti Committee)",
+        "B) हैडो कमेटी (Haddow Committee)",
+        "C) कोठारी कमेटी (Kothari Committee)",
+        "D) यशपाल कमेटी (Yashpal Committee)"
+      ],
+      "answer": "B) हैडो कमेटी (Haddow Committee)",
+      "explanation": "The question is about which committee made the statement about surge of nerves in adolescence. The correct answer, based on the provided text, is the Haddow Committee."
+    },
+    {
+      "question": "कॉलसनिक ने बालक के विकास की कितनी अवस्थाएँ बताई हैं ?",
+      "options": [
+        "A) 9",
+        "B) 7",
+        "C) 8",
+        "D) 6"
+      ],
+      "answer": "C) 8",
+      "explanation": "The question asks how many stages of child development were given by Kolesnik. Based on the context, the correct answer is 8."
+    },
+    {
+      "question": "कॉलसनिक के अनुसार, किशोरावस्था का आयु काल क्या है?",
+      "options": [
+        "A) 11 वर्ष से 13 वर्ष (11-13 years)",
+        "B) 12 वर्ष से 15 वर्ष (12-15 years)",
+        "C) 12 वर्ष से 14 वर्ष (12-14 years)",
+        "D) 12 वर्ष से 18 वर्ष (12-18 years)"
+      ],
+      "answer": "D) 12 वर्ष से 18 वर्ष (12-18 years)",
+      "explanation": "The question asks what is the age period of adolescence according to Kolesnik. Based on the provided content, the correct answer is 12 वर्ष से 18 वर्ष (12-18 years)."
+    },
+    {
+      "question": "किशोरावस्था में बालक अच्छे से तैयार होते हैं,\nदर्पण में अपने चेहरे को निरन्तर देखते हैं तथा केवत्न\nअपने आप से प्यार करते हैं। फ्रॉयड ने किशोरावस्था\nकी इस विशेषता को क्या कहा ?",
+      "options": [
+        "A) हीरो (नायक) की पूजा (Hero Worship)",
+        "B) आत्म-मोह (Narcissism)",
+        "C) समूह प्रवृत्ति (Group Tendency)",
+        "D) लैंगिक प्रेरण (Sexual Instinct)"
+      ],
+      "answer": "B) आत्म-मोह (Narcissism)",
+      "explanation": "फ्रॉयड ने किशोरावस्था की इस विशेषता को आत्म-मोह (Narcissism) कहा।"
+    },
+    {
+      "question": "इस अवस्था में बालकों में नयी खोज करने की और\nघूमने की प्रवृत्ति बहुत अधिक बढ़ जाती है?",
+      "options": [
+        "A) शैशव (Infancy)",
+        "B) उत्तर बाल्यकाल (Late Childhood)",
+        "C) किशोरावस्था (Adolescence)",
+        "D) प्रौढ़ावस्था (Adulthood)"
+      ],
+      "answer": "B) उत्तर बाल्यकाल (Late Childhood)",
+      "explanation": "उत्तर बाल्यकाल में बालकों में नयी खोज करने और घूमने की प्रवृत्ति बहुत अधिक बढ़ जाती है।"
+    },
+    {
+      "question": "विकास की किस अवस्था में एक व्यक्ति व्यावसायिक\nसमायोजन की समस्या का सामना करता है?",
+      "options": [
+        "A) वृद्धावस्था (Old Age)",
+        "B) किशोरावस्था (Adolescence)",
+        "C) बाल्यावस्था (Childhood)",
+        "D) शिशु अवस्था (Infancy)"
+      ],
+      "answer": "B) किशोरावस्था (Adolescence)",
+      "explanation": "किशोरावस्था में एक व्यक्ति व्यावसायिक समायोजन की समस्या का सामना करता है।"
+    },
+    {
+      "question": "किशोरों में ¥ SW का मुख्य कारण है?",
+      "options": [
+        "A) पीढ़ियों का अन्तर (Generation Gap)",
+        "B) अवसरों की प्रतिकूलता (Adverse Opportunities)",
+        "C) किशोरावस्था में स्वप्न दर्शन (Dreaming in Adolescence)",
+        "D) निराशा व निस्सहायता (Frustration & Helplessness)"
+      ],
+      "answer": "A) पीढ़ियों का अन्तर (Generation Gap)",
+      "explanation": "किशोरों में ¥ SW का मुख्य कारण पीढ़ियों का अन्तर है।"
+    },
+    {
+      "question": "किशोरावस्था में व्यवहार व मनोवृत्ति पर सबसे\nज्यादा प्रभाव पड़ता है?",
+      "options": [
+        "A) शिक्षक का (Teacher)",
+        "B) माता-पिता का (Parents)",
+        "C) संगी साथियों का (Peers)",
+        "D) चलचित्रों का (Movies)"
+      ],
+      "answer": "C) संगी साथियों का (Peers)",
+      "explanation": "किशोरावस्था में व्यवहार व मनोवृत्ति पर सबसे ज्यादा प्रभाव संगी साथियों का पड़ता है।"
+    },
+    {
+      "question": "किशोरावस्था की प्रमुख समस्या है -",
+      "options": [
+        "A) वजन बढ़ाने की (Gaining weight)",
+        "B) शिक्षा की (Education)",
+        "C) समायोजन की (Adjustment)",
+        "D) अच्छे परीक्षा परिणाम देने की (Good exam results)"
+      ],
+      "answer": "C) समायोजन की (Adjustment)",
+      "explanation": "किशोरावस्था की प्रमुख समस्या समायोजन की है।"
+    },
+    {
+      "question": "निम्न में से किशोरावस्था का सर्वाधिक उपयुक्त सन्दर्भ है -",
+      "options": [
+        "A) आदर्श, सुसमायोजन, आत्मसम्मान",
+        "B) दार्शनिक, सुसमायोजन, सामाजिक सेवा भावना",
+        "C) तार्किकता, अमूर्त चिन्तन व निर्णय लेना",
+        "D) निरीक्षण, विद्रोह की भावना, अनुकरण की आदत"
+      ],
+      "answer": "C) तार्किकता, अमूर्त चिन्तन व निर्णय लेना",
+      "explanation": "किशोरावस्था का सर्वाधिक उपयुक्त सन्दर्भ तार्किकता, अमूर्त चिन्तन व निर्णय लेना है।"
+    },
+    {
+      "question": "बुद्धिमत्ता का अधिकतम विकास किस अवस्था में\nहोता है?",
+      "options": [
+        "A) शैशवावस्था (Infancy)",
+        "B) बाल्यावस्था (Childhood)",
+        "C) किशोरावस्था (Adolescence)",
+        "D) प्रौढ़ावस्था (Adulthood)"
+      ],
+      "answer": "C) किशोरावस्था (Adolescence)",
+      "explanation": "बुद्धिमत्ता का अधिकतम विकास किशोरावस्था में होता है।"
+    },
+    {
+      "question": "किशोरावस्था में संज्ञानात्मक विकास की विशेषता है?",
+      "options": [
+        "A) दोहराने की प्रवृत्ति (Tendency of Repetition)",
+        "B) अनुकरण द्वारा सीखने की प्रवृत्ति (Learning by Imitation)",
+        "C) बुद्धि का अधिकतम विकास (Maximum development of intelligence)",
+        "D) मूल्य प्रवृत्यात्मक व्यवहार (Value-oriented behavior)"
+      ],
+      "answer": "C) बुद्धि का अधिकतम विकास (Maximum development of intelligence)",
+      "explanation": "किशोरावस्था में संज्ञानात्मक विकास की विशेषता बुद्धि का अधिकतम विकास है।"
+    },
+    {
+      "question": "सबसे अधिक गहन और जटिल सामाजीकरण होता है -",
+      "options": [
+        "A) व्यक्ति के पूरे जीवन में (Throughout life)",
+        "B) किशोरावस्था के दौरान (During adolescence)",
+        "C) पूर्व बाल्यावस्था के दौरान (During early childhood)",
+        "D) प्रौढ़ावस्था के दौरान (During adulthood)"
+      ],
+      "answer": "B) किशोरावस्था के दौरान (During adolescence)",
+      "explanation": "सबसे अधिक गहन और जटिल सामाजीकरण किशोरावस्था के दौरान होता है।"
+    },
+    {
+      "question": "एक ही स्थिति में घटना पर मौजूद व्यक्तियों के\nसंवेग होंगे -",
+      "options": [
+        "A) समान (Same)",
+        "B) लगभग समान (Nearly same)",
+        "C) अद्वितीय (Unique)",
+        "D) भिन्न-भिन्न (Different)"
+      ],
+      "answer": "D) भिन्न-भिन्न (Different)",
+      "explanation": "एक ही स्थिति में घटना पर मौजूद व्यक्तियों के संवेग भिन्न-भिन्न होंगे।"
+    },
+    {
+      "question": ".......... ने बालक के प्राकृतिक विकास पर बल दिया?",
+      "options": [
+        "A) मांटेसरी (Montessori)",
+        "B) सेगुइन (Seguin)",
+        "C) वर्क (Work)",
+        "D) बिनेट (Binet)"
+      ],
+      "answer": "A) मांटेसरी (Montessori)",
+      "explanation": "मांटेसरी ने बालक के प्राकृतिक विकास पर बल दिया।"
+    },
+    {
+      "question": "जब बालक जानबूझकर कुछ तथ्यों को धारण\nकरता है, वह कौन सी स्मृति कहलाती है -",
+      "options": [
+        "A) स्थायी स्मृति (Permanent Memory)",
+        "B) सक्रिय स्मृति (Active Memory)",
+        "C) निष्क्रिय स्मृति (Passive Memory)",
+        "D) यांत्रिक स्मृति (Mechanical Memory)"
+      ],
+      "answer": "B) सक्रिय स्मृति (Active Memory)",
+      "explanation": "जब बालक जानबूझकर कुछ तथ्यों को धारण करता है, वह सक्रिय स्मृति कहलाती है।"
+    },
+    {
+      "question": "हमारे मस्तिष्क का चेतना भाग है -",
+      "options": [
+        "A) 1/10",
+        "B) 2/10",
+        "C) 3/10",
+        "D) 4/10"
+      ],
+      "answer": "A) 1/10",
+      "explanation": "The conscious part of our brain is 1/10"
+    },
+    {
+      "question": "बाल मनोविज्ञान का ........ सिद्धान्त प्रारम्भ के\n4-5 वर्षों के अनुभव पर आधारित होता है।",
+      "options": [
+        "A) मनोविशेषणात्मक (Psychoanalytic)",
+        "B) व्यवहारात्मक (Behavioral)",
+        "C) क्रांति अवस्था समूह (Stage-group)",
+        "D) संज्ञानात्मक (Cognitive)"
+      ],
+      "answer": "A) मनोविशेषणात्मक (Psychoanalytic)",
+      "explanation": "The Psychoanalytic theory of child psychology is based on the experience of the first 4-5 years."
+    },
+    {
+      "question": "कौनसे सिद्धांत में बाल्यकाल के अनुभव के\nविकासात्मक आयाम पर बल दिया गया -",
+      "options": [
+        "A) व्यवहारवाद (Behaviorism)",
+        "B) प्रकार्यवाद (Typology)",
+        "C) मनोविश्रुषणवाद (Psychoanalysis)",
+        "D) संरचनावाद (Structuralism)"
+      ],
+      "answer": "C) मनोविश्रुषणवाद (Psychoanalysis)",
+      "explanation": "Psychoanalysis theory emphasizes developmental dimensions of childhood experiences."
+    },
+    {
+      "question": "व्यक्तित्व का मनोविशेषणात्मक सिद्धांत किसने\nप्रतिपादित किया है?",
+      "options": [
+        "A) अब्राहम मास्लो (Abraham Maslow)",
+        "B) सिग्मण्ड फ्रायड (Sigmund Freud)",
+        "C) कार्ल रोजर्स (Carl Rogers)",
+        "D) जीन पियाजे (Jean Piaget)"
+      ],
+      "answer": "B) सिग्मण्ड फ्रायड (Sigmund Freud)",
+      "explanation": "Sigmund Freud propounded the psychoanalytic theory of personality."
+    },
+    {
+      "question": "फ्रायड के अनुसार मन की संरचना की सही कोटि है -",
+      "options": [
+        "A) अति अहम्‌-इदम्‌ - अहम्‌",
+        "B) इदम्‌ - अहम्‌ - अति अहम्‌",
+        "C) अहम्‌-अति अहम्‌ -इदम्‌",
+        "D) इदम्‌ - अति अहम्‌ - अहम्‌"
+      ],
+      "answer": "B) इदम्‌ - अहम्‌ - अति अहम्‌",
+      "explanation": "According to Freud, the correct structure of mind is Id-Ego-Superego"
+    },
+    {
+      "question": "मनोविश्ेषणवादियों के अनुसार अतृप्\nअसामाजिक इच्छाओं का संबंध है -",
+      "options": [
+        "A) नैतिकता (Morality)",
+        "B) ईदम्‌ (Id)",
+        "C) अहम (Ego)",
+        "D) पराअहम (Superego)"
+      ],
+      "answer": "B) ईदम्‌ (Id)",
+      "explanation": "According to psychoanalysts, unfulfilled antisocial desires are related to Id"
+    },
+    {
+      "question": "निम्न में से कौनसा व्यक्तित्व का भाग तार्किक\nरूप से नियंत्रित है जो वास्तविकता के नियम\nपर आधारित है?",
+      "options": [
+        "A) इदम्‌ (Id)",
+        "B) अहम (Ego)",
+        "C) पराअहम (Superego)",
+        "D) लिंबाइडी (Libido)"
+      ],
+      "answer": "B) अहम (Ego)",
+      "explanation": "Ego part of personality is logically controlled and based on reality"
+    },
+    {
+      "question": "व्यक्तित्व का कौनसा भाग समाज के नैतिक मूल्यों\nऔर आदर्शों के आधार पर विकसित होता है?",
+      "options": [
+        "A) इदम्‌ (Id)",
+        "B) अहम (Ego)",
+        "C) पराअहम (Superego)",
+        "D) लिंबाइडी (Libido)"
+      ],
+      "answer": "C) पराअहम (Superego)",
+      "explanation": "Superego part of personality develops on the basis of society’s moral values"
+    },
+    {
+      "question": "जिन इच्छाओं की पूर्ति नहीं होती, उनका\nभंडारगृह निम्न मेंसे कौनसा है?",
+      "options": [
+        "A) इदम्‌ (Id)",
+        "B) अहम्‌ (Ego)",
+        "C) परम अहम्‌ (Superego)",
+        "D) इदम्‌ एवं अहम (Id & Ego)"
+      ],
+      "answer": "A) इदम्‌ (Id)",
+      "explanation": "Id is where the unfulfilled desires are stored."
+    },
+    {
+      "question": "निम्नलिखित में & कौनसा हमारे इन्द्रिय सुख की\nइच्छाओं का भण्डार गृह है?",
+      "options": [
+        "A) इदम्‌ (Id)",
+        "B) अहम्‌ (Ego)",
+        "C) परम अहम्‌ (Superego)",
+        "D) सूक्ष्म अहम्‌ (Sub-Ego)"
+      ],
+      "answer": "A) इदम्‌ (Id)",
+      "explanation": "Id is the storehouse of sensory pleasures"
+    },
+    {
+      "question": "फ्रॉयड की अनुशंसित व्यक्तित्व की बनावट के अनुसार,\nकौन तुरंत और अनैच्छिक रूप से मूलभूत इच्छाओं को\nसंतुष्ट करता है -",
+      "options": [
+        "A) पराअहम्‌ (Superego)",
+        "B) अहम्‌ तथा पराअहम्‌ दोनों (Ego & Superego)",
+        "C) इदम्‌ (Id)",
+        "D) अहम्‌ (Ego)"
+      ],
+      "answer": "C) इदम्‌ (Id)",
+      "explanation": "According to Freud, Id immediately and involuntarily satisfies basic impulses"
+    },
+    {
+      "question": "फ्रायड के अनुसार कौनसी विकास अवस्था में\nबच्चे का ध्यान जननांगों की तरफ जाता है?",
+      "options": [
+        "A) मुखीय (Oral)",
+        "B) लैंगिक (Phallic)",
+        "C) गुदीय (Anal)",
+        "D) प्रसुत्ति (Latency)"
+      ],
+      "answer": "B) लैंगिक (Phallic)",
+      "explanation": "According to Freud, in Phallic stage the child focuses on genitals."
+    },
+    {
+      "question": "एक सन्तुलित व्यक्तित्व वह है जिसमें -",
+      "options": [
+        "A) इदम्‌ एवं परम अहम्‌ के बीच सन्तुलन",
+        "B) इदम्‌ एवं अहम्‌ के बीच सन्तुलन",
+        "C) अहम्‌ एवं परम अहम्‌ के बीच सन्तुलन",
+        "D) जिसमें मजबूत अहम्‌ होता है"
+      ],
+      "answer": "D) जिसमें मजबूत अहम्‌ होता है",
+      "explanation": "A balanced personality is one in which there is a strong Ego"
+    },
+    {
+      "question": "अवचेतन से प्रयुक्त व्यूहरचना जो अहम को दुद्चिता से\nबचाती है, कहलाती है —",
+      "options": [
+        "A) रक्षा युक्ति (Defense mechanism)",
+        "B) स्व बचाव (Self-protection)",
+        "C) स्व प्रत्यय (Self-conception)",
+        "D) स्वं बचाव व्यूहरचनाएं (Self-defense structures)"
+      ],
+      "answer": "A) रक्षा युक्ति (Defense mechanism)",
+      "explanation": "The structure used by unconscious to protect ego from anxiety is called Defense mechanism"
+    },
+    {
+      "question": "अहम्‌ का कार्य है -",
+      "options": [
+        "A) नैतिक आचार संहिता निर्धारित करना",
+        "B) इदम्‌ व वास्तविकता के बीच समन्वयक",
+        "C) अतृप्त इच्छाओं का भंडारण",
+        "D) सुखानुभूति की प्रवृत्तियों को बिना परवाह किए\nतृप्त करना"
+      ],
+      "answer": "B) इदम्‌ व वास्तविकता के बीच समन्वयक",
+      "explanation": "The function of Ego is to coordinate between Id and reality."
+    },
+    {
+      "question": "सिग्मण्ड फ्रायड के अनुसार अचेतन मन की विशेषताओं\nको ज्ञात करने की स्वोधिक उपयुक्त विधि कौन सी है -",
+      "options": [
+        "A) वैयक्तिक अध्ययन (Individual study)",
+        "B) स्वप्न विभूषण (Dream analysis)",
+        "C) केस स्टडी (Case study)",
+        "D) प्रश्नावली (Questionnaire)"
+      ],
+      "answer": "B) स्वप्न विभूषण (Dream analysis)",
+      "explanation": "According to Freud, the best method to study unconscious mind is Dream analysis"
+    },
+    {
+      "question": "मनोविश्लेषण का प्राथमिक साधन, जिसके द्वारा Ego \"ID पर आच्छद रखता है\", कहलाता है - The primary means by which Ego controls Id is called :",
+      "options": [
+        "A) सुपर ड्गो (Superego)",
+        "B) आमदे सिद्धांत (General principle)",
+        "C) % (Conflict)",
+        "D) दबाव (Pressure/Defense)"
+      ],
+      "answer": "A) सुपर ड्गो (Superego)",
+      "explanation": "सुपर इगो व्यक्तित्व का नैतिक पहलू है जो व्यक्ति को सामाजिक नियमों और मूल्यों के अनुसार व्यवहार करने के लिए प्रेरित करता है।"
+    },
+    {
+      "question": "प्रक्षेपण (Projection) शब्द का प्रयोग सर्वप्रथम किस मनोवैज्ञानिक ने किया? Who first used the term projection?",
+      "options": [
+        "A) एरिक्सन (Erikson)",
+        "B) फ्रायड (Freud)",
+        "C) पियाजे (Piaget)",
+        "D) थार्नडाइक (Thorndike)"
+      ],
+      "answer": "B) फ्रायड (Freud)",
+      "explanation": "सिगमंड फ्रायड ने प्रक्षेपण शब्द का प्रयोग सबसे पहले किया था, जो एक रक्षा तंत्र है जिसमें व्यक्ति अपनी अस्वीकार्य भावनाओं या विचारों को दूसरे पर आरोपित करता है।"
+    },
+    {
+      "question": "एरिक्सन के मनोसामाजिक विकास के सिद्धांत के अनुसार किशोरावस्था की विशेषता है - According to Erikson’s psychosocial development theory, the characteristic of adolescence is :",
+      "options": [
+        "A) सुृजनात्मक बनाम ठहराव (Generativity vs Stagnation)",
+        "B) सम्पूर्णता बनाम हताशा (Integrity vs Despair)",
+        "C) उद्यमिता बनाम हीनभावना (Initiative vs Guilt)",
+        "D) तादात्मकता बनाम भ्रांति (Identity vs Role Confusion)"
+      ],
+      "answer": "D) तादात्मकता बनाम भ्रांति (Identity vs Role Confusion)",
+      "explanation": "According to Erikson’s psychosocial development theory, the characteristic of adolescence is Identity vs Role Confusion"
+    },
+    {
+      "question": "पियाजे के अनुसार, संज्ञानात्मक बाल विकास की कितनी अवस्थाएँ हैं?",
+      "options": [
+        "A) 3 अवस्थाएँ",
+        "B) 4 अवस्थाएँ",
+        "C) 5 अवस्थाएँ",
+        "D) 6 अवस्थाएँ"
+      ],
+      "answer": "B) 4 अवस्थाएँ",
+      "explanation": "पियाजे ने संज्ञानात्मक विकास को चार अवस्थाओं में विभाजित किया है: संवेदीप्रेरक, पूर्व-संक्रियात्मक, मूर्त संक्रियात्मक और औपचारिक संक्रियात्मक।"
+    },
+    {
+      "question": "पियाजे द्वारा दिए गए संज्ञानात्मक विकास सिद्धांत में निम्नलिखित में से कौनसा प्रमुख 'काल' नहीं है?",
+      "options": [
+        "A) संवेदीप्रेरक स्थिति (Sensory-Motor Stage)",
+        "B) पूर्व-संक्रियात्मक स्थिति (Pre-Operational Stage)",
+        "C) चक्रीय चरण (Cyclic Stage)",
+        "D) औपचारिक प्रचालन (Formal Operational Stage)"
+      ],
+      "answer": "C) चक्रीय चरण (Cyclic Stage)",
+      "explanation": "पियाजे के संज्ञानात्मक विकास सिद्धांत में संवेदीप्रेरक, पूर्व-संक्रियात्मक, मूर्त संक्रियात्मक और औपचारिक संक्रियात्मक अवस्थाएँ शामिल हैं, चक्रीय चरण नहीं।"
+    },
+    {
+      "question": "निम्न में से कौन-सी संज्ञानात्मक विकास की अवस्था नहीं है?",
+      "options": [
+        "A) प्राक्‌ संक्रियात्मक अवस्था (Pre-Operational Stage)",
+        "B) ठोस संक्रियात्मक अवस्था (Concrete Operational Stage)",
+        "C) अनौपचारिक संक्रियात्मक अवस्था (Informal Operational Stage)",
+        "D) औपचारिक संक्रियात्मक अवस्था (Formal Operational Stage)"
+      ],
+      "answer": "C) अनौपचारिक संक्रियात्मक अवस्था (Informal Operational Stage)",
+      "explanation": "पियाजे के अनुसार संज्ञानात्मक विकास की अवस्थाएँ हैं: प्राक्‌ संक्रियात्मक, ठोस संक्रियात्मक और औपचारिक संक्रियात्मक। अनौपचारिक संक्रियात्मक अवस्था कोई अवस्था नहीं है।"
+    },
+    {
+      "question": "जीन पियाजे द्वारा दी गई संज्ञानात्मक विकास की प्रथम अवस्था है -",
+      "options": [
+        "A) पूर्व-संक्रियावस्था (Pre-Operational Stage)",
+        "B) संवेदी-गामक (प्रेरक) अवस्था (Sensory-Motor Stage)",
+        "C) मूर्त संक्रियावस्था (Concrete Operational Stage)",
+        "D) औपचारिक संक्रियावस्था (Formal Operational Stage)"
+      ],
+      "answer": "B) संवेदी-गामक (प्रेरक) अवस्था (Sensory-Motor Stage)",
+      "explanation": "जीन पियाजे द्वारा दी गई संज्ञानात्मक विकास की प्रथम अवस्था संवेदी-गामक (प्रेरक) अवस्था है, जो जन्म से 2 वर्ष तक होती है।"
+    },
+    {
+      "question": "पियाजे के संज्ञानात्मक विकास सिद्धांत के अनुसार संवेदी-क्रियात्मक अवस्था होती है -",
+      "options": [
+        "A) जन्म से 2 वर्ष",
+        "B) 2 से 7 वर्ष",
+        "C) 7 से 11 वर्ष",
+        "D) 11 से 16 वर्ष"
+      ],
+      "answer": "A) जन्म से 2 वर्ष",
+      "explanation": "पियाजे के संज्ञानात्मक विकास सिद्धांत के अनुसार, संवेदी-क्रियात्मक अवस्था जन्म से 2 वर्ष तक होती है।"
+    },
+    {
+      "question": "संवेदी-पेशीय अवस्था संबंधित है -",
+      "options": [
+        "A) संज्ञानात्मक विकास (Cognitive Development)",
+        "B) सामाजिक विकास (Social Development)",
+        "C) मनोलैंगिक विकास (Psycho-Sexual Development)",
+        "D) नैतिक विकास (Moral Development)"
+      ],
+      "answer": "A) संज्ञानात्मक विकास (Cognitive Development)",
+      "explanation": "संवेदी-पेशीय अवस्था संज्ञानात्मक विकास से संबंधित है, जो जीन पियाजे के सिद्धांत का एक हिस्सा है।"
+    },
+    {
+      "question": "...... बाल्यावस्था के दौरान अपने तथा दूसरों के नजरिए में फर्क करने में अयोग्यता को दर्शाता है —",
+      "options": [
+        "A) केन्द्रस्थ (Centrism)",
+        "B) आत्म-केन्द्रस्थ (Egocentrism)",
+        "C) जणात्मवाद (Animism)",
+        "D) इनमें से कोई नहीं"
+      ],
+      "answer": "B) आत्म-केन्द्रस्थ (Egocentrism)",
+      "explanation": "आत्म-केन्द्रस्थ (Egocentrism) बाल्यावस्था के दौरान अपने तथा दूसरों के नजरिए में फर्क करने में अयोग्यता को दर्शाता है।"
+    },
+    {
+      "question": "“सूर्य बच्चे के साथ चलता है, उसके मुड़ने का अनुकरण करता है और उसकी बात सुनता है” - यह कथन किस गुण की ओर इंगित करता है?",
+      "options": [
+        "A) पराहम्‌-केन्द्रीयता (Decentration)",
+        "B) केन्द्रीयता (Centrism)",
+        "C) संजीव चिंतन (Animistic Thinking)",
+        "D) वस्तु स्थायित्व (Object Permanence)"
+      ],
+      "answer": "C) संजीव चिंतन (Animistic Thinking)",
+      "explanation": "यह कथन संजीव चिंतन (Animistic Thinking) की ओर इंगित करता है, जिसमें निर्जीव वस्तुओं को सजीव माना जाता है।"
+    },
+    {
+      "question": "'एक विशेष स्तर पर बच्चे मौलिक तर्क का इस्तेमाल करना शुरू कर देते हैं तथा सभी प्रकार के प्रश्नों का जवाब जानना चाहते हैं।' पियाजे ने इसे 'अंतर्ज्ञान' कहा है। यह किस अवस्था का लक्षण है -",
+      "options": [
+        "A) साकार संचालन (Concrete Operational Stage)",
+        "B) पूर्व-संचालन (Pre-Operational Stage)",
+        "C) औपचारिक संचालन (Formal Operational Stage)",
+        "D) उपर्युक्त कोई भी नहीं"
+      ],
+      "answer": "B) पूर्व-संचालन (Pre-Operational Stage)",
+      "explanation": "पियाजे ने 'अंतर्ज्ञान' को पूर्व-संचालन (Pre-Operational Stage) अवस्था का लक्षण बताया है, जिसमें बच्चे मौलिक तर्क का इस्तेमाल करना शुरू कर देते हैं और सभी प्रकार के प्रश्नों का जवाब जानना चाहते हैं।"
+    },
+    {
+      "question": "वह अवस्था जब बच्चा तार्किक रूप से वस्तुओं व घटनाओं W चिंतन प्रारम्भ करता है -",
+      "options": [
+        "A) पूर्व-संक्रियात्मक अवस्था (Pre-Operational Stage)",
+        "B) मूर्त संक्रियात्मक अवस्था (Concrete Operational Stage)",
+        "C) संवेदी प्रेरक अवस्था (Sensory-Motor Stage)",
+        "D) औपचारिक संक्रियात्मक अवस्था (Formal Operational Stage)"
+      ],
+      "answer": "B) मूर्त संक्रियात्मक अवस्था (Concrete Operational Stage)",
+      "explanation": "मूर्त संक्रियात्मक अवस्था (Concrete Operational Stage) में बच्चा तार्किक रूप से वस्तुओं व घटनाओं के बारे में चिंतन प्रारम्भ करता है।"
+    },
+    {
+      "question": "पियाजे के सिद्धांतानुसार बालक के संज्ञानात्मक विकास की 'मूर्त संक्रियात्मक अवस्था' का समयकाल क्या है -",
+      "options": [
+        "A) जन्म से 2 वर्ष",
+        "B) 2 वर्ष से 7 वर्ष",
+        "C) 7 वर्ष से 11 वर्ष",
+        "D) 11 वर्ष से अधिक"
+      ],
+      "answer": "C) 7 वर्ष से 11 वर्ष",
+      "explanation": "पियाजे के सिद्धांतानुसार बालक के संज्ञानात्मक विकास की 'मूर्त संक्रियात्मक अवस्था' का समयकाल 7 वर्ष से 11 वर्ष है।"
+    },
+    {
+      "question": "किस आयु में बालक वर्ष, माह, तारीख एवं वार का ज्ञान कर लैता है?",
+      "options": [
+        "A) 6 वर्ष",
+        "B) 12 वर्ष",
+        "C) 9 वर्ष",
+        "D) 14 वर्ष"
+      ],
+      "answer": "C) 9 वर्ष",
+      "explanation": "लगभग 9 वर्ष की आयु में बालक वर्ष, माह, तारीख एवं वार का ज्ञान कर लेता है।"
+    },
+    {
+      "question": "जीन पियाजे के अनुसार संज्ञानात्मक विकास की अंतिम अवस्था कौनसी है?",
+      "options": [
+        "A) संवेदिक-पेशीय अवस्था (Sensory-Motor Stage)",
+        "B) अमूर्त सक्रियात्मक अवस्था (Formal Operational Stage)",
+        "C) उत्तर संक्रियात्मक अवस्था (Post-Operational Stage)",
+        "D) मूर्त-संक्रियात्मक अवस्था (Concrete Operational Stage)"
+      ],
+      "answer": "B) अमूर्त सक्रियात्मक अवस्था (Formal Operational Stage)",
+      "explanation": "जीन पियाजे के अनुसार संज्ञानात्मक विकास की अंतिम अवस्था अमूर्त सक्रियात्मक अवस्था (Formal Operational Stage) है।"
+    },
+    {
+      "question": "पियाजे के अनुसार औपचारिक सक्रियात्मक अवस्था में व्यक्ति परिकल्पात्मक ढंग से समस्याओं पर विचार कर सकते है, इसका अर्थ है कि -",
+      "options": [
+        "A) संभावनाओं पर विचार कर सकते है व परिकल्पना की जाँच कर सकते है",
+        "B) परिकल्पनाओं पर विचार पर जांच कर सकते है",
+        "C) उपर्युक्त दोनों सही",
+        "D) उपर्युक्त दोनों में से कोई नही"
+      ],
+      "answer": "A) संभावनाओं पर विचार कर सकते है व परिकल्पना की जाँच कर सकते है",
+      "explanation": "औपचारिक सक्रियात्मक अवस्था में व्यक्ति परिकल्पात्मक ढंग से समस्याओं पर विचार कर सकते है, इसका अर्थ है कि संभावनाओं पर विचार कर सकते है व परिकल्पना की जाँच कर सकते है।"
+    },
+    {
+      "question": "जीन पियाजे की निम्न में से कौन सी पुस्तक नहीं है?",
+      "options": [
+        "A) दी लेंग्वेज एण्ड थोट ऑफ दी चाइल्ड (1926)",
+        "B) दी चाइल्ड कन्सेप्शन ऑफ टाइम (1946)",
+        "C) साइकोलोजी एण्ड चाइल्ड डवलपमेंट (1953)",
+        "D) दी साइकोलोजी ऑफ दी चाइल्ड (1969)"
+      ],
+      "answer": "C) साइकोलोजी एण्ड चाइल्ड डवलपमेंट (1953)",
+      "explanation": "साइकोलोजी एण्ड चाइल्ड डवलपमेंट (1953) जीन पियाजे की पुस्तक नहीं है।"
+    },
+    {
+      "question": "अनुभूति बच्चे और वातावरण के बीच s क्रिया की निरंतर प्रक्रिया से विकसित होती है। यह किस सिद्धांत में परिलक्षित होती है?",
+      "options": [
+        "A) थॉर्नडाइक अधिगम सिद्धांत",
+        "B) पियाजे संज्ञानात्मक विकास सिद्धांत",
+        "C) टोलमैन संकेत अधिगम",
+        "D) कोहलर अधिगम सिद्धांत"
+      ],
+      "answer": "B) पियाजे संज्ञानात्मक विकास सिद्धांत",
+      "explanation": "अनुभूति बच्चे और वातावरण के बीच क्रिया की निरंतर प्रक्रिया से विकसित होती है। यह पियाजे संज्ञानात्मक विकास सिद्धांत में परिलक्षित होती है।"
+    },
+    {
+      "question": "पियाजे द्वारा प्रयुक्त न किया गया नाम कौन-सा है?",
+      "options": [
+        "A) आत्मीकरण (Assimilation)",
+        "B) संगठन (Organization)",
+        "C) स्कीमा (Schema)",
+        "D) अधिग्रहण / उद्दातीकरण (A cquisition)"
+      ],
+      "answer": "D) अधिग्रहण / उद्दातीकरण (A cquisition)",
+      "explanation": "अधिग्रहण / उद्दातीकरण (A cquisition) नाम पियाजे द्वारा प्रयुक्त नहीं किया गया है।"
+    },
+    {
+      "question": "जब हम वर्तमान 'स्कीमा' का प्रयोग बाह्मा जगत के विश्वेषण हेतु करते हैं, तब उसे कहा जाता है -",
+      "options": [
+        "A) आत्मसात्मीकरण (Assimilation)",
+        "B) सम्बन्ध (Relation)",
+        "C) अनुकूलन (Accommodation)",
+        "D) संतुलन (Equilibration)"
+      ],
+      "answer": "A) आत्मसात्मीकरण (Assimilation)",
+      "explanation": "जब हम वर्तमान 'स्कीमा' का प्रयोग बाह्मा जगत के विश्वेषण हेतु करते हैं, तब उसे आत्मसात्मीकरण (Assimilation) कहा जाता है।"
+    },
+    {
+      "question": "'स्कीमा' का मतलब है -",
+      "options": [
+        "A) खण्डन क्रियाविधि (Process of Refutation)",
+        "B) अधिगम विधि (Method of Learning)",
+        "C) लंबे समय में याददाश्त में सूचना के संगठित पैकेट्स (Organized packets of information in long-term memory)",
+        "D) शारीरिक प्रतिवाद क्रियाविधि (Physical Response Mechanism)"
+      ],
+      "answer": "C) लंबे समय में याददाश्त में सूचना के संगठित पैकेट्स (Organized packets of information in long-term memory)",
+      "explanation": "'स्कीमा' का मतलब है लंबे समय में याददाश्त में सूचना के संगठित पैकेट्स।"
+    },
+    {
+      "question": "जीन पियाजे ने बालक एवं उसके वातावरण के मध्य चलने वाली क्रिया द्वारा निर्मित समतुल्यन को कहा है -",
+      "options": [
+        "A) अनुकूलन (Adaptation)",
+        "B) स्कीमा (Schema)",
+        "C) संरक्षण (Conservation)",
+        "D) अंतःप्रज्ञा (Intuition)"
+      ],
+      "answer": "A) अनुकूलन (Adaptation)",
+      "explanation": "जीन पियाजे ने बालक एवं उसके वातावरण के मध्य चलने वाली क्रिया द्वारा निर्मित समतुल्यन को अनुकूलन (Adaptation) कहा है।"
+    },
+    {
+      "question": "आत्मसात्करण & —",
+      "options": [
+        "A) वर्तमान स्कीमा का प्रयोग बाह्मा जगत के विशेषण के लिए",
+        "B) बेहतर में बदलने की प्रक्रिया",
+        "C) आंतरिक दुनिया के अनुकूल होना",
+        "D) कोई विकल्प सही नहीं है"
+      ],
+      "answer": "A) वर्तमान स्कीमा का प्रयोग बाह्मा जगत के विशेषण के लिए",
+      "explanation": "आत्मसात्करण का अर्थ है वर्तमान स्कीमा का प्रयोग बाह्मा जगत के विशेषण के लिए।"
+    },
+    {
+      "question": "किसने यह मत दिया कि भाषा विचार की अन्तर्वस्तु का निर्धारण करती है?",
+      "options": [
+        "A) फ्रायड (Freud)",
+        "B) वुण्ड (Wundt)",
+        "C) पियाजे (Piaget)",
+        "D) वहार्फ (Whorf)"
+      ],
+      "answer": "D) वहार्फ (Whorf)",
+      "explanation": "वहार्फ (Whorf) ने यह मत दिया कि भाषा विचार की अन्तर्वस्तु का निर्धारण करती है।"
+    },
+    {
+      "question": "पियाजे ने 'स्थानीकरण' शब्द का प्रयोग किया है",
+      "options": [
+        "A) अधिक उपर्युक्त लिए स्थान परिवर्तन",
+        "B) नवीन परिस्थिति हेतु समायोजन",
+        "C) नवीन व पुराने में एकीकरण",
+        "D) अवसर के अतिक्रमण हेतु स्थान लेना"
+      ],
+      "answer": "C) नवीन व पुराने में एकीकरण",
+      "explanation": "पियाजे ने 'स्थानीकरण' शब्द का प्रयोग नवीन व पुराने में एकीकरण के लिए किया है।"
+    },
+    {
+      "question": "निम्न में से कौन पियाजे के अनुसार बौद्धिक विकास का निर्धारक तत्व नहीं है?",
+      "options": [
+        "A) सामाजिक संचरण (Social Transmission",
+        "B) अनुभव (Experience)",
+        "C) संतुलनीकरण (Equilibration)",
+        "D) इनमें से कोई नहीं (None of these)"
+      ],
+      "answer": "D) इनमें से कोई नहीं (None of these)",
+      "explanation": "सामाजिक संचरण, अनुभव, और संतुलनीकरण सभी पियाजे के अनुसार बौद्धिक विकास के निर्धारक तत्व हैं।"
+    },
+    {
+      "question": "पियाजे के सिद्धांत में एक प्रक्रिया जो 'पुराने' और 'नए' धारणाएँ और अनुभवों के बीच संतुलन क्रिया है, जाना जाता है —",
+      "options": [
+        "A) सामवेश (Inclusion)",
+        "B) समायोजन (Accommodation)",
+        "C) संतुलन (Equilibration)",
+        "D) ज्ञान विघ्न (Cognitive Conflict)"
+      ],
+      "answer": "C) संतुलन (Equilibration)",
+      "explanation": "पियाजे के सिद्धांत में एक प्रक्रिया जो 'पुराने' और 'नए' धारणाएँ और अनुभवों के बीच संतुलन क्रिया है, संतुलन (Equilibration) जाना जाता है।"
+    },
+    {
+      "question": "निर्जीव वस्तुओं को सजीव गुण देने वाली प्रकृति को पियाजे ने क्या नाम दिया?",
+      "options": [
+        "A) कल्पना (Imagination)",
+        "B) केन्द्रीयकरण (Centralization)",
+        "C) सजीव चिंतन (Animistic Thinking)",
+        "D) वस्तु स्थैतर्य (Object Permanence)"
+      ],
+      "answer": "C) सजीव चिंतन (Animistic Thinking)",
+      "explanation": "निर्जीव वस्तुओं को सजीव गुण देने वाली प्रकृति को पियाजे ने सजीव चिंतन (Animistic Thinking) नाम दिया।"
+    },
+    {
+      "question": "पियाजे के अनुसार 4 से 8 माह में कौनसा संज्ञानात्मक विकास होता है?",
+      "options": [
+        "A) हाथ-मुंह संबंधन (Hand-mouth coordination)",
+        "B) आँख-हाथ संबंधन (Eye-hand coordination)",
+        "C) प्रतिवर्ती क्रिया (Reflex action)",
+        "D) बोलना शुरू (Start speaking)"
+      ],
+      "answer": "B) आँख-हाथ संबंधन (Eye-hand coordination)",
+      "explanation": "पियाजे के अनुसार 4 से 8 माह में आँख-हाथ संबंधन (Eye-hand coordination) संज्ञानात्मक विकास होता है।"
+    },
+    {
+      "question": "पियाजे के संज्ञानात्मक विकास चरणों में से कौन एक सही नहीं है?",
+      "options": [
+        "A) पूर्वज्ञान (Pre-knowledge)",
+        "B) नये पदार्थों का आत्मीकरण (Assimilation of new materials)",
+        "C) संवेदी-गामक अवस्था (Sensorimotor stage)",
+        "D) पूर्व संक्रियात्मक अवस्था (Preoperational stage)"
+      ],
+      "answer": "A) पूर्वज्ञान (Pre-knowledge)",
+      "explanation": "पूर्वज्ञान (Pre-knowledge) पियाजे के संज्ञानात्मक विकास चरणों में से सही नहीं है।"
+    },
+    {
+      "question": "किसने बच्चों से वस्तु स्थैतर्य के विकास को समझने में सहायता की?",
+      "options": [
+        "A) पियाजे (Piaget)",
+        "B) फेस्टिंगर (Festinger)",
+        "C) एरिक्सन (Erikson)",
+        "D) बैलाक (Baillargeon)"
+      ],
+      "answer": "A) पियाजे (Piaget)",
+      "explanation": "पियाजे ने बच्चों में वस्तु स्थैतर्य के विकास को समझने में सहायता की।"
+    },
+    {
+      "question": "अतिरिक्त संज्ञानात्मक भार का मुख्य कारण क्या है?",
+      "options": [
+        "A) अपर्याप्त पृष्ठभूमि ज्ञान (Insufficient background knowledge)",
+        "B) खराब रणनीतियाँ और विचलन (Poor strategies and distractions)",
+        "C) कार्य की आंतरिक जटिलता (Intrinsic complexity of task)",
+        "D) उदाहरणों की अधिक मात्रा (Excessive number of examples)"
+      ],
+      "answer": "B) खराब रणनीतियाँ और विचलन (Poor strategies and distractions)",
+      "explanation": "खराब रणनीतियाँ और विचलन अतिरिक्त संज्ञानात्मक भार का मुख्य कारण हैं।"
+    },
+    {
+      "question": "पूर्व-क्रियात्मक अवस्था में शिक्षक द्वारा लिये जाने वाला निर्णय कौन-सा नहीं है?",
+      "options": [
+        "A) शिक्षण विधियों का चयन (Selection of teaching methods)",
+        "B) शिक्षण सामग्री का चयन (Selection of teaching material)",
+        "C) विद्यार्थियों का मूल्यांकन करना (Evaluating students",
+        "D) कक्षा शिक्षण की अवधि (Duration of classroom teaching)"
+      ],
+      "answer": "D) कक्षा शिक्षण की अवधि (Duration of classroom teaching)",
+      "explanation": "कक्षा शिक्षण की अवधि पूर्व-क्रियात्मक अवस्था में शिक्षक द्वारा लिया जाने वाला निर्णय नहीं है।"
+    },
+    {
+      "question": "एक बच्चे द्वारा समान दिखने वाले सभी पुरुषों को 'पापा' कहना किस प्रक्रिया का उदाहरण है?",
+      "options": [
+        "A) अनुकूलन (Accommodation)",
+        "B) विकास (Development)",
+        "C) अधिगम (Learning)",
+        "D) सहशीकरण (Socialization)"
+      ],
+      "answer": "D) सहशीकरण (Socialization)",
+      "explanation": "एक बच्चे द्वारा समान दिखने वाले सभी पुरुषों को 'पापा' कहना सहशीकरण (Socialization) प्रक्रिया का उदाहरण है।"
+    },
+    {
+      "question": "आंतरिक संज्ञानात्मक भार का सबसे अच्छा उदाहरण कौन-सा है?",
+      "options": [
+        "A) एक कार्य के लिये कई उदाहरणों की आवश्यकता है",
+        "B) एक छात्र जो जटिल तत्त्वों को पहचानने के लिए संघर्ष कर रहा है",
+        "C) विनाशकरी दृश्यों वाला पाठ",
+        "D) असंबंधित पृष्ठभूमि शोर को प्रबंधित करना"
+      ],
+      "answer": "B) एक छात्र जो जटिल तत्त्वों को पहचानने के लिए संघर्ष कर रहा है",
+      "explanation": "एक छात्र जो जटिल तत्त्वों को पहचानने के लिए संघर्ष कर रहा है आंतरिक संज्ञानात्मक भार का सबसे अच्छा उदाहरण है।"
+    },
+    {
+      "question": "पूर्व-सक्रियात्मक अवस्था के दौरान कौन-सी क्षमता विकसित होती है?",
+      "options": [
+        "A) तार्किक तर्क (Logical reasoning)",
+        "B) प्रतीकात्मक सोच (Symbolic thinking)",
+        "C) मूर्त चिन्तन (Concrete thinking)",
+        "D) काल्पनिक सोच (Imaginary thinking)"
+      ],
+      "answer": "B) प्रतीकात्मक सोच (Symbolic thinking)",
+      "explanation": "पूर्व-सक्रियात्मक अवस्था के दौरान प्रतीकात्मक सोच (Symbolic thinking) क्षमता विकसित होती है।"
+    },
+    {
+      "question": "अधिसंज्ञानात्मक कौशलों के अन्तर्गत 'निगरानी' में क्या शामिल है?",
+      "options": [
+        "A) किसी कार्य को कितना समय देना है इसका निर्णय लेना",
+        "B) प्रश्न पूछना जैसे \"क्या यह समझा में आ रहा है?\"",
+        "C) प्रतिक्रिया के बिना कार्य पूरा करना",
+        "D) कार्य की कठिनाई को अनदेखा करना"
+      ],
+      "answer": "B) प्रश्न पूछना जैसे \"क्या यह समझा में आ रहा है?\"",
+      "explanation": "अधिसंज्ञानात्मक कौशलों के अन्तर्गत 'निगरानी' में प्रश्न पूछना जैसे \"क्या यह समझा में आ रहा है?\" शामिल है।"
+    },
+    {
+      "question": "पियाजे के संज्ञानात्मक विकास के चरणों के अनुसार, बच्चे किस चरण में वस्तु स्थायित्व विकसित करते हैं?",
+      "options": [
+        "A) प्राक-संक्रियात्मक चरण (Pre-operational stage)",
+        "B) संवेदी मोटर चरण (Sensory-motor stage)",
+        "C) मूर्त संक्रियात्मक चरण (Concrete operational stage)",
+        "D) औपचारिक संक्रियात्मक चरण (Formal operational stage)"
+      ],
+      "answer": "B) संवेदी मोटर चरण (Sensory-motor stage)",
+      "explanation": "पियाजे के संज्ञानात्मक विकास के चरणों के अनुसार, बच्चे संवेदी मोटर चरण (Sensory-motor stage) में वस्तु स्थायित्व विकसित करते हैं।"
+    },
+    {
+      "question": "निम्न में से किसने सामाजिक रचनावाद दर्शन पर अत्यधिक बल दिया ?\nWho among the following emphasized the philosophy of Social Constructivism the most?",
+      "options": [
+        "A) वायगोत्स्की (Vygotsky)",
+        "B) पियाजे (Piaget)",
+        "C) डेवी (Dewey)",
+        "D) कोलबर्ग (Kohlberg)"
+      ],
+      "answer": "A) वायगोत्स्की (Vygotsky)",
+      "explanation": "सामाजिक रचनावाद दर्शन पर वायगोत्स्की ने अत्यधिक बल दिया।"
+    },
+    {
+      "question": "शिक्षण-अधिगम प्रक्रिया में \"स्कैफोल्डिंग\" का क्या अर्थ है?\nIn the teaching-learning process, what does \"Scaffolding' mean?",
+      "options": [
+        "A) सभी शिक्षण कार्यों के लिए स्थायी सहायता",
+        "B) छात्रों को कार्य में स्वतंत्रता प्राप्त करने में मदद के लिए अस्थायी सहायता",
+        "C) छात्रों की रटने की क्षमता का मूल्यांकन",
+        "D) छात्रों के लिए कार्यों को पूरा करना"
+      ],
+      "answer": "B) छात्रों को कार्य में स्वतंत्रता प्राप्त करने में मदद के लिए अस्थायी सहायता",
+      "explanation": "स्कैफोल्डिंग का अर्थ है छात्रों को कार्य में स्वतंत्रता प्राप्त करने में मदद के लिए अस्थायी सहायता।"
+    },
+    {
+      "question": "स्कैफोल्डिंग निम्नलिखित में से किस संज्ञानात्मक विकास के सिद्धान्त से सम्बन्धित है?",
+      "options": [
+        "A) ब्रूनर (Bruner)",
+        "B) पियाजे (Piaget)",
+        "C) वाइगोत्सकी (Vygotsky)",
+        "D) गिलफोर्ड (Guilford)"
+      ],
+      "answer": "C) वाइगोत्सकी (Vygotsky)",
+      "explanation": "स्कैफोल्डिंग वाइगोत्सकी के संज्ञानात्मक विकास के सिद्धान्त से सम्बन्धित है।"
+    },
+    {
+      "question": "संज्ञानात्मक विकास के 'सामाजिक सांस्कृतिक सिद्धांत' को किसने प्रस्तावित किया था?",
+      "options": [
+        "A) कोहलबर्ग (Kohlberg)",
+        "B) लेव वाइगोत्सकी (Lev Vygotsky)",
+        "C) जे.एस. ब्रूनर (J.S. Bruner)",
+        "D) जीन पियाजे (Jean Piaget)"
+      ],
+      "answer": "B) लेव वाइगोत्सकी (Lev Vygotsky)",
+      "explanation": "लेव वाइगोत्सकी ने संज्ञानात्मक विकास के 'सामाजिक सांस्कृतिक सिद्धांत' को प्रस्तावित किया था।"
+    },
+    {
+      "question": "किसका मानना था कि भाषा न केवल विचार का निर्धारण करती है अपितु इसमें पहले भी उत्पन्न होती है?",
+      "options": [
+        "A) न्हार्फ (Whorf)",
+        "B) पियाजे (Piaget)",
+        "C) वाइगोत्सकी (Vygotsky)",
+        "D) मास्लो (Maslow)"
+      ],
+      "answer": "C) वाइगोत्सकी (Vygotsky)",
+      "explanation": "वाइगोत्सकी का मानना था कि भाषा न केवल विचार का निर्धारण करती है अपितु इसमें पहले भी उत्पन्न होती है।"
+    },
+    {
+      "question": "निम्नलिखित में से किस मनोवैज्ञानिक ने बच्चों को ज्ञान के सक्रिय जिज्ञासु के रूप में देखते हुए उनके चिन्तन पर सामाजिक एवं सांस्कृतिक विषय-वस्तुओं के प्रभाव को महत्व दिया ?",
+      "options": [
+        "A) जॉन बी. वॉट्सन (John B. Watson)",
+        "B) लेव वाइगोत्सकी (Lev Vygotsky)",
+        "C) जीन पियाजे (Jean Piaget)",
+        "D) लरिन्स कोहलबर्ग (Lawrence Kohlberg)"
+      ],
+      "answer": "B) लेव वाइगोत्सकी (Lev Vygotsky)",
+      "explanation": "लेव वाइगोत्सकी ने बच्चों को ज्ञान के सक्रिय जिज्ञासु के रूप में देखते हुए उनके चिन्तन पर सामाजिक एवं सांस्कृतिक विषय-वस्तुओं के प्रभाव को महत्व दिया।"
+    },
+    {
+      "question": "वाइगोत्सकी के अनुसार बालक सीखते हैं?",
+      "options": [
+        "A) अनुकरण से (Through imitation)",
+        "B) परिपक्व होने से (Through maturation)",
+        "C) जब पुनर्बलन प्रदान किया जाता है (When reinforcement is provided)",
+        "D) वयस्कों और समवयस्कों के साथ परस्पर क्रिया से (Through interaction with adults and peers)"
+      ],
+      "answer": "D) वयस्कों और समवयस्कों के साथ परस्पर क्रिया से (Through interaction with adults and peers)",
+      "explanation": "वाइगोत्सकी के अनुसार बालक वयस्कों और समवयस्कों के साथ परस्पर क्रिया से सीखते हैं।"
+    },
+    {
+      "question": "कौन-सा सिद्धान्त निजी भाषण पर पर्यावरण संदर्भों के प्रभाव को महत्व देता है?",
+      "options": [
+        "A) वाइगोत्स्की का सिद्धांत (Vygotsky's Theory)",
+        "B) पियाजे का सिद्धांत (Piaget's Theory)",
+        "C) दोनों सिद्धांत समान रुप (Both theories equally)",
+        "D) कोई भी सिद्धांत नहीं (None of these)"
+      ],
+      "answer": "A) वाइगोत्स्की का सिद्धांत (Vygotsky's Theory)",
+      "explanation": "वाइगोत्स्की का सिद्धांत निजी भाषण पर पर्यावरण संदर्भों के प्रभाव को महत्व देता है।"
+    },
+    {
+      "question": "9 वर्ष के बालक की नैतिक तर्कना आधारित होती है -",
+      "options": [
+        "A) किसी कार्य के भौतिक परिणाम उसकी अच्छाई और बुराई को निर्धारित करते है",
+        "B) कोई कार्य सही होना इस बात पर निर्भर करता है कि उससे व्यक्ति की अपनी आवश्यकता पूर्ति होती है।",
+        "C) नियमों का पालन करने बदले में कुछ लाभ मिलना चाहिए।",
+        "D) सही कार्य वह है जो उस व्यक्ति के द्वारा किया जाये तो अन्य व्यक्तियों को अपने व्यवहार से प्रभावित करता है।"
+      ],
+      "answer": "A) किसी कार्य के भौतिक परिणाम उसकी अच्छाई और बुराई को निर्धारित करते है",
+      "explanation": "9 वर्ष के बालक की नैतिक तर्कना किसी कार्य के भौतिक परिणाम उसकी अच्छाई और बुराई को निर्धारित करते है पर आधारित होती है।"
+    },
+    {
+      "question": "कोहलबर्ग के नैतिक विकास के चरणों के अनुसार, कौन-सा चरण व्यक्तिगत अधिकारों और न्याय के सार्वभौमिक सिद्धांतों पर केन्द्रित है?",
+      "options": [
+        "A) आज्ञापालन अभिविन्यास",
+        "B) सामाजिक अनुबन्ध अभिविन्यास",
+        "C) कानून और व्यवस्था अभिविन्यास",
+        "D) सार्वभौमिक नैतिक सिद्धांत अभिविन्यास"
+      ],
+      "answer": "D) सार्वभौमिक नैतिक सिद्धांत अभिविन्यास",
+      "explanation": "कोहलबर्ग के नैतिक विकास के चरणों के अनुसार, सार्वभौमिक नैतिक सिद्धांत अभिविन्यास चरण व्यक्तिगत अधिकारों और न्याय के सार्वभौमिक सिद्धांतों पर केन्द्रित है।"
+    },
+    {
+      "question": "निम्नलिखित में कौन-सा बच्चों के भाषायी विकास को नकारात्मक रूप से प्रभावित करता है?",
+      "options": [
+        "A) परिवार की प्रकृति एकल",
+        "B) स्वायत्त रुप से साथियों स संपर्क बनाने की स्वतंत्रता",
+        "C) माता-पिता द्वारा प्रदत्त प्रेरणा की उपलब्धता",
+        "D) बहुजन्म (जुड़वाँ)"
+      ],
+      "answer": "A) परिवार की प्रकृति एकल",
+      "explanation": "एकल परिवार में बच्चों को भाषायी विकास के लिए कम अवसर मिलते हैं।"
     }
-  ],
-  "startNumber": 1
+  ]
 }

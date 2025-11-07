@@ -9,7 +9,7 @@ const { spawn } = require('child_process');
 //path of binaries of pdfpoppler in your operating system
 // For Windows, update this path to where pdftoppm.exe is located
 // Example: 'C:\\path\\to\\poppler\\bin\\pdftoppm.exe'
-const PDFTOPPM = process.env.PDFTOPPM_PATH || 'pdftoppm';
+const PDFTOPPM = process.env.PDFTOPPM_PATH || path.join(__dirname, '..', 'poppler', 'poppler-23.08.0', 'Library', 'bin', 'pdftoppm.exe');
 //Importing pdf.js library for parsing our pdf and get its text 
 const pdfJs = require("pdfjs-dist/legacy/build/pdf.js");
 // Importing Google Generative AI
@@ -26,7 +26,7 @@ pdfJs.GlobalWorkerOptions.workerSrc = null;
 
 
 //path of the pdf file you are uploading 
-const pathPDF=process.argv[2];
+const pathPDF=process.argv.slice(2).join(' ');
 
 //check if the path is there or empty 
 if(!pathPDF){
@@ -34,8 +34,14 @@ if(!pathPDF){
     process.exit(1);
 }
 
-//Threshold for text extraction (characters per page)
-const TEXT_THRESHOLD=50 
+//Threshold for text extraction (characters per page) - lowered for better extraction
+const TEXT_THRESHOLD=10
+
+// Performance optimization settings
+const BATCH_SIZE = 5; // Process 5 pages in parallel
+const MAX_CONCURRENT_API_CALLS = 1; // Stricter concurrency to respect rate limits
+const CHUNK_SIZE = 12000; // Larger chunks to reduce number of AI calls
+const OCR_DPI = 200; // Reduced DPI for faster OCR 
 
 // Instantiate the Gemini model
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_KEY);
@@ -183,128 +189,147 @@ async function extractTextFromPDF(pdfPath) {
     }
   }
 
-  //iterating for each page
-  for (let pageNum = 1; pageNum <= pdfDocument.numPages; pageNum++) {
+  // Process pages in parallel batches for better performance
+  console.log(`🚀 Processing ${pdfDocument.numPages} pages in parallel batches...`);
+  
+  const allPages = Array.from({ length: pdfDocument.numPages }, (_, i) => i + 1);
+  let processedPages = 0;
+
+  // Process pages in batches
+  for (let i = 0; i < allPages.length; i += BATCH_SIZE) {
+    const batch = allPages.slice(i, i + BATCH_SIZE);
+    console.log(`🔄 Processing batch ${Math.floor(i/BATCH_SIZE) + 1}/${Math.ceil(allPages.length/BATCH_SIZE)} (pages ${batch[0]}-${batch[batch.length-1]})`);
+    
+    // Process batch in parallel
+    const batchPromises = batch.map(pageNum => processPage(pdfDocument, pageNum, pdfPath, tempDir));
+    const batchResults = await Promise.allSettled(batchPromises);
+    
+    // Collect results
+    batchResults.forEach((result, index) => {
+      const pageNum = batch[index];
+      if (result.status === 'fulfilled' && result.value) {
+        extractedText += result.value + '\n\n';
+        processedPages++;
+        console.log(`✅ Page ${pageNum}: Processed successfully (${result.value.length} chars)`);
+      } else {
+        console.error(`❌ Page ${pageNum}: Failed - ${result.reason?.message || 'Unknown error'}`);
+        // Try to continue with partial text if available
+        if (result.status === 'fulfilled' && result.value === '') {
+          console.log(`⚠️ Page ${pageNum}: Empty result, continuing...`);
+        }
+      }
+    });
+  }
+
+  console.log(`\n🎉 Processing complete: ${processedPages}/${pdfDocument.numPages} pages successful`);
+  return extractedText;
+}
+
+// Process individual page with smart text extraction
+async function processPage(pdfDocument, pageNum, pdfPath, tempDir) {
+  try {
+    console.log(`📄 Processing page ${pageNum}...`);
+    
+    // Step 1: Try PDF.js text extraction first (fastest)
     const page = await pdfDocument.getPage(pageNum);
     const textContent = await page.getTextContent();
     const pageText = textContent.items.map(item => item.str);
     const joinedLen = pageText.join("").length;
 
-      // Check if page is an image or has insufficient text
-      if (joinedLen < TEXT_THRESHOLD) {
-        console.log(`\n📄 Page ${pageNum} appears to be an image or has insufficient text (${joinedLen} chars < ${TEXT_THRESHOLD} threshold).. using OCR`);
-        
-        let outputPath = null;
-        let grayPath = null;
-        let ocrText = '';
-        
-        try {
-          // Step 1: Convert PDF page to image with higher DPI for better OCR
-          const useDpi = 400; // Increased DPI for better Hindi character recognition
-          console.log(`🔄 Converting page ${pageNum} to image (${useDpi} DPI)...`);
-          
-          // Run pdftoppm with increased timeout and error handling
+    console.log(`📊 Page ${pageNum}: Extracted ${joinedLen} characters`);
+
+    // Check if text quality is good enough
+    if (joinedLen >= TEXT_THRESHOLD) {
+      console.log(`⚡ Page ${pageNum}: Fast text extraction (${joinedLen} chars)`);
+      return pageText.join(" ");
+    }
+    
+    // Step 2: Fallback to OCR if text quality is poor
+    console.log(`🔍 Page ${pageNum}: Using OCR fallback (${joinedLen} chars)`);
+    const ocrResult = await processPageWithOCR(pageNum, pdfPath, tempDir);
+    return ocrResult || pageText.join(" "); // Return OCR result or fallback to original text
+    
+  } catch (error) {
+    console.error(`❌ Page ${pageNum} processing failed: ${error.message}`);
+    // Return empty string instead of throwing to continue processing
+    return "";
+  }
+}
+
+// OCR processing for individual page
+async function processPageWithOCR(pageNum, pdfPath, tempDir) {
+  const pagePrefix = "page";
+  const format = "png";
+  
+  let outputPath = '';
+  
+  try {
+    // Convert PDF page to image with optimized settings
+    console.log(`🔄 Converting page ${pageNum} to image (${OCR_DPI} DPI)...`);
+    
           const { stderr } = await runPdftoppmOnePage(
-            pdfPath, 
-            pageNum, 
-            pagePrefix, 
-            tempDir, 
-            useDpi, 
-            180000 // 3 minute timeout
+      pdfPath, pageNum, pagePrefix, tempDir, OCR_DPI, 60000 // Reduced timeout
           );
           
           if (stderr && stderr.trim()) {
-            console.warn(`⚠️ pdftoppm stderr: ${stderr}`);
+      console.warn(`⚠️ Page ${pageNum} pdftoppm warning: ${stderr}`);
           }
 
           // Find the produced image file
           outputPath = findOutputFile(pagePrefix, pageNum, format, tempDir);
           if (!outputPath) {
-            throw new Error(`❌ Converted image not found in ${tempDir}`);
-          }
-          console.log(`✅ Image generated: ${outputPath}`);
+      console.warn(`⚠️ Page ${pageNum}: Converted image not found, skipping OCR`);
+      return null;
+    }
 
-          // Create grayscale version for better OCR
-          grayPath = outputPath.replace(/\.(png|jpe?g)$/i, "_gray.$1");
-          console.log(`🖼️  Converting to grayscale for better OCR...`);
-          
-          // Use sharp to enhance the image before OCR
-          try {
-            await runWithTimeout(
-              sharp(outputPath)
-                .grayscale()
-                .normalize()
-                .modulate({ brightness: 1.1, contrast: 1.1 })
-                .sharpen()
-                .toFile(grayPath),
-              30000, // 30s timeout
-              `sharp grayscale page ${pageNum}`
-            );
-            console.log(`✅ Grayscale image saved: ${grayPath}`);
-          } catch (sharpError) {
-            console.warn(`⚠️ Image processing warning: ${sharpError.message}. Continuing with original image.`);
-            grayPath = outputPath; // Fallback to original image
-          }
-
-          // Perform OCR with timeout and retry logic
-          const maxRetries = 2;
-          let retryCount = 0;
-          let lastError = null;
-          
-          while (retryCount <= maxRetries) {
-            try {
-              console.log(`🔍 Running OCR (attempt ${retryCount + 1}/${maxRetries + 1})...`);
-              ocrText = await runWithTimeout(
-                extractTextFromImage(grayPath),
-                120000, // 2 minute timeout per attempt
-                `OCR page ${pageNum}`
-              );
-              
-              if (ocrText && ocrText.trim().length > 10) { // Ensure we got meaningful text
-                console.log(`✅ OCR successful! Extracted ${ocrText.length} characters`);
-                break;
-              } else {
-                throw new Error('OCR returned empty or insufficient text');
-              }
-              
-            } catch (ocrError) {
-              lastError = ocrError;
-              retryCount++;
-              if (retryCount <= maxRetries) {
-                console.warn(`⚠️ OCR attempt ${retryCount} failed: ${ocrError.message}. Retrying...`);
-                await new Promise(resolve => setTimeout(resolve, 2000)); // Wait 2s before retry
-              }
-            }
-          }
-          
-          if (!ocrText || ocrText.trim().length <= 10) {
-            throw lastError || new Error('OCR failed after all retries');
-          }
-          
-          // Append OCR result with page marker
-          extractedText += `--- Page ${pageNum} (OCR) ---\n${ocrText}\n\n`;
-
-      } catch (err) {
-        const errorMsg = `OCR failed for page ${pageNum}: ${err && err.message ? err.message : err}`;
-        console.error('\x1b[31m%s\x1b[0m', errorMsg); // Red color for error
-        if (err.message && err.message.includes('pdftoppm')) {
-          console.error('\x1b[33m%s\x1b[0m', 'Please make sure Poppler is installed and added to your system PATH.');
-          console.error('\x1b[33m%s\x1b[0m', 'Download Poppler for Windows: https://github.com/oschwartz10612/poppler-windows/releases/');
-          console.error('\x1b[33m%s\x1b[0m', 'After installation, add the bin folder to your system PATH or set the PDFTOPPM_PATH environment variable.');
-        }
-        extractedText += `--- Page ${pageNum} (OCR Failed) ---\n${pageText.join(" ")}\n\n`;
-      } finally {
-        try { if (outputPath && fs.existsSync(outputPath)) fs.unlinkSync(outputPath); } catch (e) {}
-        try { if (grayPath && fs.existsSync(grayPath)) fs.unlinkSync(grayPath); } catch (e) {}
+    // Perform OCR directly (skip image processing for speed)
+    console.log(`🔍 Performing OCR on page ${pageNum}...`);
+    const ocrText = await extractTextFromImage(outputPath);
+    
+    if (!ocrText || ocrText.trim().length <= TEXT_THRESHOLD) {
+      console.warn(`⚠️ Page ${pageNum}: OCR result too short (${ocrText?.length || 0} chars)`);
+      return null;
+    }
+    
+    console.log(`✅ Page ${pageNum}: OCR successful (${ocrText.length} chars)`);
+    return ocrText;
+    
+  } catch (error) {
+    console.warn(`⚠️ Page ${pageNum}: OCR failed: ${error.message}`);
+    return null;
+  } finally {
+    // Cleanup
+    if (outputPath && fs.existsSync(outputPath)) {
+      try {
+        fs.unlinkSync(outputPath);
+      } catch (cleanupError) {
+        // Silent cleanup
       }
-    } else {
-      extractedText += `--- Page ${pageNum} ---\n${pageText.join(" ")}\n\n`;
     }
   }
-
-  return extractedText;
 }
 
+// Helper function to find output file
+function findOutputFile(prefix, pageNum, format, dir) {
+  try {
+    const files = fs.readdirSync(dir);
+    const patterns = [
+      `${prefix}-${String(pageNum).padStart(3, '0')}.${format}`, // page-001.png
+      `${prefix}-${String(pageNum).padStart(2, '0')}.${format}`,  // page-01.png
+      `${prefix}-${pageNum}.${format}`,                           // page-1.png
+      `${prefix}${pageNum}.${format}`                              // page1.png
+    ];
+    
+    for (const pattern of patterns) {
+      if (files.includes(pattern)) {
+        return path.join(dir, pattern);
+      }
+    }
+    return null;
+  } catch (error) {
+    return null;
+  }
+}
 
 // Helper function to clean JSON response
 function cleanJsonResponse(text) {
@@ -317,28 +342,37 @@ function cleanJsonResponse(text) {
 //formatter/summarizer - utility 
 async function formatText(rawText, userPrompt, startNumber = 1) {
     try {
-        const prompt = `Please carefully analyze the following text and extract all educational content, questions, and answers. 
-        If the text appears to be just page numbers or navigation, look deeper for actual content.
+        const prompt = `Please extract mcq only that is given only not create any new mcq.
         
         Text: """${rawText}"""
         
-        Format the output as a JSON array of objects with the following structure:
+        REQUIREMENTS:
+      
+        1. For existing MCQs: Keep them as-is but ensure A, B, C, D format
+        2. ALL output must be in MCQ format with A, B, C, D options
+        
+        OUTPUT FORMAT (ALWAYS MCQ):
         [
             {
-                "\u092A\u094D\u0930\u0936\u094D\u0928": "The question text in Hindi",
-                "\u0935\u093F\u0915\u0932\u094D‍प": ["Option 1 in Hindi", "Option 2 in Hindi", ...],
-                "\u0909\u0924\u094D\u0924\u0930": "The correct answer in Hindi",
-                "\u0935\u094D‍य\u093E\u0916\u094D‍य\u093E": "Explanation in Hindi"
-            },
-            ...
+                "question": "The question text in original language",
+                "options": ["A) Option A text", "B) Option B text", "C) Option C text", "D) Option D text"],
+                "answer": "A) Option A text",
+                "explanation": "Explanation in original language"
+            }
         ]
         
-        Important notes:
-        1. If the text seems to be just page numbers, look for actual content in the text
-        2. If you find any educational content, questions, or answers, include them
-        3. If the text is in English, translate it to Hindi
-        4. If no questions are found, try to extract key concepts or important points
-        5. If the text is from an educational book, focus on extracting learning content
+        MCQ GENERATION RULES:
+        1. For existing questions: Keep question, generate 4 options (A, B, C, D), mark correct answer
+
+        2. Always provide exactly 4 options with A, B, C, D prefixes
+        3. Make one option clearly correct based on the content
+        4. Include relevant explanations
+        
+        IMPORTANT:
+        1. Preserve the original language of the text
+        2. If text seems to be just page numbers, look deeper for actual content
+        3. Ensure answer format matches one of the options exactly
+        
         
         ${userPrompt ? `Additional instructions: ${userPrompt}` : ''}
         `;
@@ -428,20 +462,100 @@ function saveOutputToJson(obj, filename = 'output.json') {
   console.log(`✅ JSON output saved to ${filename}`);
 }
 
-//Helper function:split text into safe chunks for gemini
-function chunkText(text, maxLen=4000){
-  const parts=[];
-  let current="";
-  for(const line of text.split("\n")){
-    if((current+line).length>maxLen){
-      parts.push(current);
-      current=line+"\n";
+// Optimized text chunking for better efficiency
+function chunkText(text, maxLen = CHUNK_SIZE) {
+  const parts = [];
+  let current = "";
+  
+  for (const line of text.split("\n")) {
+    if ((current + line).length > maxLen) {
+      if (current.trim()) parts.push(current.trim());
+      current = line + "\n";
     } else {
-      current+=line+"\n";
+      current += line + "\n";
     }
   }
-  if(current.trim()) parts.push(current);
+  
+  if (current.trim()) parts.push(current.trim());
   return parts;
+}
+
+// Batch AI processing with concurrency control
+async function processBatchWithAI(chunks, userPrompt) {
+  const results = [];
+  const semaphore = new Array(MAX_CONCURRENT_API_CALLS).fill(null);
+  const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+  
+  // Retry helper honoring 429 retry hints when available
+  async function withRetry(fn, attempts = 5, baseDelayMs = 1000) {
+    let lastErr;
+    for (let i = 0; i < attempts; i++) {
+      try {
+        return await fn();
+      } catch (e) {
+        lastErr = e;
+        const msg = typeof e?.message === 'string' ? e.message : String(e || '');
+        const match = msg.match(/retry in\s+(\d+(?:\.\d+)?)s/i);
+        const serverDelay = match ? Math.ceil(parseFloat(match[1]) * 1000) : 0;
+        const backoff = serverDelay || baseDelayMs * 2 ** i;
+        await sleep(Math.min(backoff, 60000));
+      }
+    }
+    throw lastErr;
+  }
+  
+  const processChunk = async (chunk, index) => {
+    // Wait for available slot
+    await new Promise(resolve => {
+      const checkSlot = () => {
+        const slotIndex = semaphore.findIndex(slot => slot === null);
+        if (slotIndex !== -1) {
+          semaphore[slotIndex] = index;
+          resolve();
+        } else {
+          setTimeout(checkSlot, 10);
+        }
+      };
+      checkSlot();
+    });
+    
+    try {
+      console.log(`🤖 Processing chunk ${index + 1}/${chunks.length}...`);
+      const result = await withRetry(() => formatText(chunk, userPrompt, results.length + 1));
+      // Gentle pacing to avoid per-minute free-tier limits
+      await sleep(4500);
+      
+      // Release slot
+      const slotIndex = semaphore.findIndex(slot => slot === index);
+      if (slotIndex !== -1) semaphore[slotIndex] = null;
+      
+      return result;
+    } catch (error) {
+      const slotIndex = semaphore.findIndex(slot => slot === index);
+      if (slotIndex !== -1) semaphore[slotIndex] = null;
+      throw error;
+    }
+  };
+  
+  const promises = chunks.map((chunk, index) => processChunk(chunk, index));
+  const chunkResults = await Promise.allSettled(promises);
+  
+  chunkResults.forEach((result, index) => {
+    if (result.status === 'fulfilled') {
+      const val = result.value;
+      if (val && Array.isArray(val.results)) {
+        results.push(...val.results);
+      } else {
+        console.error(`❌ Chunk ${index + 1} failed (fulfilled without results): ${val?.error || 'No results returned'}`);
+      }
+    } else {
+      const reason = result.reason;
+      const msg = reason?.message || (typeof reason === 'string' ? reason : JSON.stringify(reason));
+      console.error(`❌ Chunk ${index + 1} failed: ${msg}`);
+    }
+  });
+  
+  return results;
 }
 
 //Helper function:Count how many "Question" the model produced
@@ -452,41 +566,40 @@ function countQuestions(text){
   return count;
 }
 
-//main function
+// Optimized main function with batch processing
 async function main(){
     try{
-        //extracting the text from pdf
-        const text=await extractTextFromPDF(pathPDF);
-        console.log("Extracted Text:\n",text);
-
-        //getting input 
-        const rl=readline.createInterface({
-            input:process.stdin,
-            output:process.stdout,
-        });
-
-        //taking input of user query 
-        rl.question("Enter your query:\n", async(userPrompt) => {
-            const chunks = chunkText(text);
-            let finalResults = [];
-            let nextNumber = 1;
-
-            for (let i = 0; i < chunks.length; i++) {
-                console.log(`\n--- Processing Chunk ${i + 1}/${chunks.length} ---`);
-                const out = await formatText(chunks[i], userPrompt, nextNumber);
-                console.log(`Chunk ${i + 1} Output:\n`, out);
-
-                if (out && out.results) {
-                    finalResults = finalResults.concat(out.results);
-                    nextNumber += out.results.length;
-                }
-            }
-
-            saveOutputToJson({ results: finalResults }, 'output.json');
-            console.log("\nFinal JSON:\n", JSON.stringify(finalResults, null, 2));
-            rl.close();
-        })
-
+        console.log(`\n🚀 Starting optimized PDF to MCQ conversion...`);
+        console.log(`📄 File: ${pathPDF}`);
+        console.log(`⚡ Optimizations: Parallel processing, Smart extraction, Batch AI calls\n`);
+        
+        const startTime = Date.now();
+        
+        // Step 1: Extract text with parallel processing
+        const text = await extractTextFromPDF(pathPDF);
+        console.log(`\n📝 Text extraction complete: ${text.length} characters`);
+        
+        if (!text.trim()) {
+            throw new Error("No text extracted from PDF");
+        }
+        
+        // Step 2: Process with AI in batches
+        const chunks = chunkText(text);
+        console.log(`\n🔄 Processing ${chunks.length} chunks with AI...`);
+        
+        const userPrompt = "Extract all questions, options, answers and explanations";
+        const results = await processBatchWithAI(chunks, userPrompt);
+        
+        // Step 3: Save results
+        saveOutputToJson({ results }, 'output.json');
+        
+        const endTime = Date.now();
+        const processingTime = (endTime - startTime) / 1000;
+        
+        console.log(`\n🎉 Conversion complete!`);
+        console.log(`📊 Results: ${results.length} MCQs generated`);
+        console.log(`⏱️ Processing time: ${processingTime.toFixed(2)} seconds`);
+        console.log(`📈 Performance: ${(chunks.length / processingTime).toFixed(2)} chunks/second`);
      
     }
     catch(err){
